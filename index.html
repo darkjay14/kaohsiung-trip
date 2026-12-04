@@ -1,303 +1,1563 @@
-<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>高雄四天三夜 10/31–11/3｜港都・夕陽・演唱會</title><meta name="theme-color" content="#1b1446">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#1b1446;--deep:#120d33;--sun:#ff7a45;--pink:#ff4f8b;--gold:#ffc857;--sea:#2ec4d6;--card:rgba(255,255,255,.07);--line:rgba(255,255,255,.14);--txt:#f4f1ff;--mut:#b9b3d9}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{font-family:"Noto Sans TC",system-ui,sans-serif;background:var(--deep);color:var(--txt);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:var(--gold)}
-.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:24px 20px 56px;overflow:hidden;
-background:linear-gradient(180deg,#2a1a6e 0%,#7b2d8e 38%,#ff4f8b 62%,#ff7a45 78%,#ffc857 90%,#0b3a5c 90.2%,#06233a 100%)}
-.sunball{position:absolute;left:50%;top:58%;width:min(70vw,360px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
-background:radial-gradient(circle at 50% 40%,#fff2b3,#ffc857 45%,#ff7a45 75%);box-shadow:0 0 120px 40px rgba(255,140,80,.55);animation:rise 3s ease-out both}
-.sunball::after{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(180deg,transparent 0 58%,rgba(123,45,142,.85) 58% 61%,transparent 61% 66%)}
-@keyframes rise{from{transform:translate(-50%,-10%);opacity:0}to{transform:translate(-50%,-50%);opacity:1}}
-.waves{position:absolute;left:0;right:0;bottom:0;height:12%;background:repeating-linear-gradient(180deg,rgba(255,200,87,.25) 0 2px,transparent 2px 9px);animation:shim 4s linear infinite}
-@keyframes shim{50%{opacity:.5}}
-.stars i{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;animation:tw 3s infinite}
-@keyframes tw{50%{opacity:.2}}
-.notes{position:absolute;inset:0;pointer-events:none}.notes span{position:absolute;bottom:20%;font-size:22px;opacity:0;animation:fl 7s linear infinite}
-@keyframes fl{0%{transform:translateY(0) rotate(0);opacity:0}15%{opacity:.85}100%{transform:translateY(-70vh) rotate(25deg);opacity:0}}
-.hero-c{position:relative;z-index:2;max-width:760px;margin:0 auto;width:100%}
-.kicker{letter-spacing:.35em;font-size:12px;text-transform:uppercase;color:#ffe9c7}
-h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(40px,11vw,84px);line-height:1.05;margin:.2em 0;text-shadow:0 6px 30px rgba(0,0,0,.35)}
-h1 em{font-style:normal;background:linear-gradient(90deg,#fff,#ffe9a8);-webkit-background-clip:text;color:transparent}
-.sub{color:#fff3e8;font-size:15px}
-.cd{display:flex;gap:10px;margin-top:22px}.cd div{flex:1;background:rgba(18,13,51,.45);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:12px 4px;text-align:center}
-.cd b{display:block;font-family:"Noto Serif TC";font-size:clamp(26px,7vw,40px);font-variant-numeric:tabular-nums}.cd small{color:#ffe0cc;font-size:12px}
-.cdlab{margin-top:10px;font-size:13px;color:#ffe9c7}
-nav{position:sticky;top:0;z-index:50;display:flex;gap:6px;overflow-x:auto;padding:10px 14px;background:rgba(18,13,51,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);scrollbar-width:none}
-nav a{flex:none;color:var(--txt);text-decoration:none;font-size:14px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);transition:.25s}
-nav a.on,nav a:hover{background:linear-gradient(90deg,var(--pink),var(--sun));border-color:transparent}
-main{max-width:820px;margin:0 auto;padding:0 16px 80px}
-section{padding-top:56px}
-h2{font-family:"Noto Serif TC",serif;font-size:clamp(26px,6vw,36px);margin-bottom:6px;display:flex;align-items:center;gap:10px}
-h2 .no{font-size:13px;font-family:"Noto Sans TC";color:var(--sun);border:1px solid var(--sun);border-radius:99px;padding:1px 10px}
-.lead{color:var(--mut);margin-bottom:18px;font-size:14px}
-.reveal{opacity:0;transform:translateY(28px);transition:.8s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
-.tab{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:14px;padding:10px 4px;font:inherit;cursor:pointer;transition:.3s;text-align:center}
-.tab b{display:block;font-family:"Noto Serif TC";font-size:18px}.tab small{color:var(--mut);font-size:11px}
-.tab.on{background:linear-gradient(135deg,var(--pink),var(--sun));border-color:transparent;transform:translateY(-2px);box-shadow:0 10px 30px -10px var(--pink)}.tab.on small{color:#fff}
-.dayhead{display:flex;justify-content:space-between;align-items:end;gap:10px;margin-bottom:8px}
-.dayhead h3{font-family:"Noto Serif TC";font-size:22px}
-.prog{height:6px;background:var(--card);border-radius:9px;overflow:hidden;margin-bottom:18px}.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--sea),var(--gold),var(--pink));transition:width .5s}
-.tl{position:relative;padding-left:28px}.tl::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),var(--pink),var(--sea))}
-.ev{position:relative;margin-bottom:12px;opacity:0;transform:translateX(-16px);animation:slide .5s forwards}
-@keyframes slide{to{opacity:1;transform:none}}
-.ev .dot{position:absolute;left:-26px;top:16px;width:16px;height:16px;border-radius:50%;background:var(--deep);border:3px solid var(--gold);transition:.3s}
-.ev.done .dot{background:var(--sea);border-color:var(--sea)}
-.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
-.row{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
-.time{flex:none;font-weight:700;color:var(--gold);min-width:54px;font-variant-numeric:tabular-nums}
-.ev.done .txt{text-decoration:line-through;color:var(--mut)}
-.chk{flex:none;margin-left:auto;width:24px;height:24px;border-radius:8px;border:2px solid var(--line);display:grid;place-items:center;transition:.25s}
-.done .chk,.item.done .chk{background:var(--sea);border-color:var(--sea)}.chk::after{content:"✓";font-size:14px;color:var(--deep);opacity:0}.done .chk::after{opacity:1}
-.tbtn{margin-top:8px;background:none;border:1px dashed var(--line);color:var(--sea);border-radius:99px;padding:3px 12px;font:inherit;font-size:12px;cursor:pointer}
-.tr{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s}.tr.open{grid-template-rows:1fr}.tr>div{overflow:hidden}
-.tr .st{margin-top:8px;padding:8px 12px;border-left:3px solid var(--sea);background:rgba(46,196,214,.08);border-radius:0 10px 10px 0;font-size:14px}.st b{color:var(--sea);display:block}
-.maplink{font-size:12px;margin-left:8px;text-decoration:none}
-.bus{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
-.bus .box{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;transition:.3s}
-.bus .mine{border-color:var(--gold);background:rgba(255,200,87,.12)}.bus .next{border-color:var(--pink);box-shadow:0 0 0 2px var(--pink),0 0 24px -4px var(--pink)}
-.bus .past{opacity:.35}
-.tag{font-size:11px;padding:1px 8px;border-radius:99px;background:var(--pink);color:#fff}.tag.g{background:var(--gold);color:var(--deep)}
-.clock{font-size:13px;color:var(--mut);margin:-6px 0 12px}
-.stay{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.stay .box{padding:18px;position:relative;overflow:hidden}.stay .box::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--sun),var(--pink))}
-.stay h4{font-family:"Noto Serif TC";font-size:18px;margin-bottom:8px}.kv{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;border-bottom:1px dashed var(--line)}.kv span:first-child{color:var(--mut)}
-.badge{font-size:12px;padding:1px 10px;border-radius:99px}.ok{background:rgba(46,196,214,.2);color:#7be8f5}.warn{background:rgba(255,200,87,.2);color:var(--gold)}.no{background:rgba(255,79,139,.2);color:#ff9cbf}
-.item{display:flex;align-items:center;gap:10px;padding:10px 14px;margin-bottom:8px;cursor:pointer;transition:.3s}
-.item.done .t{text-decoration:line-through;color:var(--mut)}
-.x{margin-left:auto;background:none;border:none;color:var(--mut);font-size:18px;cursor:pointer}
-.add{display:flex;gap:8px;margin-top:8px}.add input{flex:1;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:10px 12px;font:inherit}
-.btn{background:linear-gradient(90deg,var(--pink),var(--sun));border:none;color:#fff;border-radius:12px;padding:10px 16px;font:inherit;cursor:pointer}.btn.ghost{background:var(--card);border:1px solid var(--line)}
-.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.chip{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:99px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer;transition:.25s}.chip.on{background:var(--gold);color:var(--deep);border-color:var(--gold)}
-.foods{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
-.food{padding:16px;animation:pop .45s both}@keyframes pop{from{opacity:0;transform:scale(.94)}}
-.food h4{font-family:"Noto Serif TC";font-size:17px;display:flex;justify-content:space-between;gap:8px;align-items:start}
-.food .sig{color:var(--gold);font-size:14px;margin:4px 0 8px}.food p{font-size:13px;color:var(--mut)}.food .area{font-size:11px;color:var(--sea)}
-.food .act{display:flex;gap:10px;margin-top:10px;font-size:13px}
-.note{font-size:13px;color:var(--mut);background:rgba(255,200,87,.08);border-left:3px solid var(--gold);padding:8px 12px;border-radius:0 10px 10px 0;margin-bottom:12px}
-.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.links a{font-size:13px;text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:6px 10px;color:var(--txt)}.links a small{color:var(--mut);margin-left:4px}
-.alert{background:linear-gradient(135deg,rgba(255,79,139,.18),rgba(255,122,69,.12));border:1px solid rgba(255,79,139,.5);border-radius:16px;padding:16px;font-size:14px}
-.map{width:100%;height:280px;border:0;border-radius:16px;margin-top:12px;filter:saturate(.9)}
-footer{text-align:center;color:var(--mut);font-size:12px;padding:30px 16px 50px}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.ev{opacity:1;transform:none}}
-</style></head><body>
-<header class="hero"><div class="stars" id="stars"></div><div class="sunball"></div><div class="waves"></div><div class="notes" id="notes"></div>
-<div class="hero-c"><div class="kicker">Kaohsiung · Harbor · Live</div><h1>高雄<br><em>四天三夜</em></h1>
-<p class="sub">10/31（六）– 11/3（二）｜駁二・演唱會・佛光山・旗津夕陽・野森動物學校・蓮池潭</p>
-<div class="cd" id="cd"><div><b id="cdd">--</b><small>天</small></div><div><b id="cdh">--</b><small>時</small></div><div><b id="cdm">--</b><small>分</small></div><div><b id="cds">--</b><small>秒</small></div></div>
-<div class="cdlab" id="cdlab">距離 10/31 09:31 高鐵 117 出發</div></div></header>
-<nav id="nav"><a href="#plan" class="on">行程</a><a href="#bus">公車</a><a href="#stay">住宿</a><a href="#todo">待辦</a><a href="#pack">行李</a><a href="#food">小吃</a><a href="#ref">連結</a></nav>
-<main>
-<section id="plan" class="reveal"><h2><span class="no">01</span>每日行程</h2><p class="lead">點一下項目可打勾，進度會存在這支手機的瀏覽器。</p>
-<div class="tabs" id="tabs"></div><div class="dayhead"><h3 id="dtitle"></h3><span id="dcount" class="badge warn"></span></div><div class="prog"><i id="dprog"></i></div><div class="tl" id="tl"></div>
-<iframe class="map" id="dmap" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></section>
-<section id="bus" class="reveal"><h2><span class="no">02</span>E02 哈佛快線 假日時刻</h2><p class="lead">11/1（日）用。金框＝我們要搭的班次，粉框＝下一班（依現在時間）。</p><p class="clock" id="clock"></p>
-<div class="chips"><button class="chip on" data-b="0">高鐵左營站發車</button><button class="chip" data-b="1">佛陀紀念館發車</button><button class="chip" id="mineOnly">只看我的班次</button></div><div class="bus" id="busg"></div>
-<div class="alert" style="margin-top:14px">⚠️ 11/2 回程：農會(內門)站 13:57 的 8035 是下午唯一一班，錯過要等到 18:12。出發當天用「高雄 i-bus」APP 看即時到站。渡輪、公車票價和計程車費皆未確認，以現場為準。</div></section>
-<section id="stay" class="reveal"><h2><span class="no">03</span>住宿</h2><p class="lead">兩晚分兩處，11/1 記得 11:00 前退房。</p><div class="stay">
-<div class="box"><h4>10/31–11/1 頂樓套房（Airbnb）</h4><div class="kv"><span>位置</span><span>前金區文武二街附近（大立百貨／中央公園）</span></div><div class="kv"><span>入住</span><span>15:00 後</span></div><div class="kv"><span>退房</span><span>11:00 前</span></div><div class="kv"><span>寄放行李</span><span class="badge warn">待房東確認</span></div><a class="maplink" style="margin:10px 0 0;display:inline-block" target="_blank" href="https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%89%8D%E9%87%91%E5%8D%80%E6%96%87%E6%AD%A6%E4%BA%8C%E8%A1%97">📍 地圖（區域）</a></div>
-<div class="box"><h4>11/1–11/3 稻芯旅店 駁二愛河館</h4><div class="kv"><span>英文</span><span>Legend Hotel Pier 2</span></div><div class="kv"><span>房型</span><span>創意特大床房</span></div><div class="kv"><span>早餐</span><span>含 2 份</span></div><div class="kv"><span>狀態</span><span class="badge ok">已確認</span></div><a class="maplink" style="margin:10px 0 0;display:inline-block" target="_blank" href="https://www.google.com/maps/search/?api=1&query=%E7%A8%BB%E8%8A%AF%E6%97%85%E5%BA%97%20%E9%A7%81%E4%BA%8C%E6%84%9B%E6%B2%B3%E9%A4%A8">📍 地圖</a></div></div></section>
-<section id="todo" class="reveal"><h2><span class="no">04</span>待辦事項</h2><p class="lead">出發前搞定。</p><div id="todos"></div></section>
-<section id="pack" class="reveal"><h2><span class="no">05</span>行李清單</h2><p class="lead" id="packc"></p><div id="packs"></div>
-<div class="add"><input id="newp" placeholder="新增物品，例如：耳塞"><button class="btn" id="addp">新增</button></div><button class="btn ghost" id="resetp" style="margin-top:8px;font-size:13px">還原預設</button></section>
-<section id="food" class="reveal"><h2><span class="no">06</span>小吃推薦</h2><p class="lead">依地區或日期篩選，徽章顯示「我們那天」有沒有開。</p>
-<div class="chips" id="fdays"></div><div class="chips" id="fareas"></div><div class="note" id="fnote"></div><div class="foods" id="foods"></div><div class="links" id="flinks"></div>
-<p class="lead" style="margin-top:14px">營業時間來自 2026 年前後的文章和地圖資料，店家可能臨時公休，出發前再看一次 Google 地圖。</p></section>
-<section id="ref" class="reveal"><h2><span class="no">07</span>參考連結</h2><div class="links">
-<a target="_blank" href="https://www.kbus.com.tw/upload/timetable/E02.htm">高雄客運 E02 時刻表<small>kbus.com.tw</small></a>
-<a target="_blank" href="https://www.kbus.com.tw/upload/timetable/8035.htm">高雄客運 8035 時刻表<small>kbus.com.tw</small></a>
-<a target="_blank" href="https://www.kbus.com.tw/upload/timetable/E01AB.htm">高雄客運 E01A 時刻表<small>kbus.com.tw</small></a>
-<a target="_blank" href="https://www.fgsbmc.org.tw/tw/visit-info.aspx">佛陀紀念館參觀資訊<small>fgsbmc.org.tw</small></a>
-<a target="_blank" href="https://www.yessen.com.tw/">野森動物學校<small>yessen.com.tw</small></a></div></section>
-</main><footer>港都見 ☀️🎶🌊 · Kaohsiung 2026</footer>
-<script>
-const days = [
-  { key: "d1", label: "10/31 六", title: "抵達高雄・駁二・演唱會", items: [
-    { id: "1a", time: "08:45", text: "從萬華搭計程車到台北車站", transit: [{ title: "計程車", detail: "萬華 → 台北車站，車資未確認" }] },
-    { id: "1b", time: "09:31", text: "高鐵 117 車次 台北 → 左營 11:05", transit: [{ title: "高鐵 117", detail: "台北 09:31 發車，左營 11:05 抵達" }] },
-    { id: "1c", time: "11:05", text: "捷運紅線到中央公園站，到前金套房寄放行李（待房東確認）", transit: [{ title: "捷運紅線", detail: "左營站 → 中央公園站，再走到前金區文武二街附近的套房" }] },
-    { id: "1d", time: "12:00", text: "鹽埕午餐" },
-    { id: "1e", time: "12:45", text: "逛駁二（到 14:15）" },
-    { id: "1f", time: "14:30", text: "搭輕軌到高雄流行音樂中心排隊", transit: [{ title: "輕軌", detail: "駁二一帶 → 高雄流行音樂中心，票價未確認" }] },
-    { id: "1g", time: "16:00", text: "演唱會" },
-    { id: "1h", time: "晚上", text: "鹽埕吃晚餐，計程車回套房", transit: [{ title: "計程車", detail: "鹽埕 → 前金套房，車資未確認" }] },
-  ]},
-  { key: "d2", label: "11/1 日", title: "佛光山・旗津", items: [
-    { id: "2a", time: "10:30前", text: "退房，計程車到稻芯旅店寄行李", transit: [{ title: "計程車", detail: "前金套房 → 稻芯旅店駁二愛河館，車資未確認" }] },
-    { id: "2b", time: "10:15", text: "出發：鹽埕埔站橘線 → 美麗島轉紅線 → 左營站", transit: [{ title: "捷運", detail: "鹽埕埔（橘線）→ 美麗島轉紅線 → 左營" }] },
-    { id: "2c", time: "11:00", text: "高鐵左營站第 3 站牌搭 E02 哈佛快線，11:31 到佛陀紀念館", transit: [{ title: "E02 哈佛快線", detail: "高鐵左營站第 3 站牌上車，票價未確認" }] },
-    { id: "2d", time: "11:31", text: "佛陀紀念館參觀，館內素食午餐（10:30–14:00）" },
-    { id: "2e", time: "14:43", text: "佛陀紀念館站搭 E02 回左營 15:14（不是滿香園旁站）", transit: [{ title: "E02 回程", detail: "在佛陀紀念館站上車，不是滿香園旁站" }] },
-    { id: "2f", time: "約16:00", text: "捷運到西子灣站，走到鼓山渡輪站搭渡輪到旗津", transit: [{ title: "捷運 + 渡輪", detail: "左營 → 西子灣站，步行到鼓山渡輪站，渡輪票價未確認" }] },
-    { id: "2g", time: "17:20", text: "旗後砲台看夕陽、旗津老街、海鮮晚餐" },
-    { id: "2h", time: "晚上", text: "渡輪回鼓山，回旅店入住" },
-  ]},
-  { key: "d3", label: "11/2 一", title: "內門野森動物學校", items: [
-    { id: "3a", time: "早上", text: "旅店早餐" },
-    { id: "3b", time: "07:50", text: "出發，搭捷運到左營" },
-    { id: "3c", time: "08:40", text: "E01A 旗美國道快捷 → 09:20 旗山轉運站", transit: [{ title: "E01A", detail: "高鐵左營站 08:40 → 旗山轉運站 09:20，票價未確認" }] },
-    { id: "3d", time: "09:55", text: "搭 8035 → 10:15 農會(內門)站，步行約 10 分鐘", transit: [{ title: "8035", detail: "旗山 09:55 → 農會(內門) 10:15；平日不停野森動物學校站" }] },
-    { id: "3e", time: "10:25", text: "野森動物學校（10:00–17:00，最後入園 16:00；門票已購、已預約）" },
-    { id: "3f", time: "13:57", text: "回程：農會(內門)站 8035 → 14:15 旗山（下午唯一一班）", transit: [{ title: "8035 回程", detail: "錯過的話下一班 18:12。備案：請園區叫計程車到旗山，接 16:30 或 17:30 的 E01A" }] },
-    { id: "3g", time: "14:30", text: "E01A → 15:10 左營" },
-    { id: "3h", time: "晚上", text: "愛河逛街、晚餐" },
-  ]},
-  { key: "d4", label: "11/3 二", title: "蓮池潭・賦歸", items: [
-    { id: "4a", time: "早上", text: "旅店早餐、退房，帶行李出發" },
-    { id: "4b", time: "上午", text: "蓮池潭龍虎塔" },
-    { id: "4c", time: "中午", text: "果貿眷村午餐" },
-    { id: "4d", time: "下午", text: "買伴手禮（漢神巨蛋或左營站）" },
-    { id: "4e", time: "18:00", text: "到左營站" },
-    { id: "4f", time: "18:35", text: "高鐵 676 車次 左營 → 台北 20:33", transit: [{ title: "高鐵 676", detail: "左營 18:35 發車，台北 20:33 抵達" }] },
-  ]},
-];
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WIRED CHAYA 茶屋 × 蔦屋書店｜內場新人訓練手冊</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- JSZip（用於一鍵讀取並自動配對 封存.zip 內的餐點截圖） -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <!-- Google Fonts: Noto Serif TC & Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
 
-const todos = [
-  { id: "t1", text: "傳訊息問房東 能否提早寄放行李（日文稿已擬，還沒傳）", init: false },
-  { id: "t2", text: "野森動物學校預約與門票", init: true },
-  { id: "t3", text: "下載高雄 i-bus APP", init: false },
-  { id: "t4", text: "一卡通／悠遊卡儲值", init: false },
-];
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            washi: '#F8F6F0',
+            washiDark: '#EFECE3',
+            walnut: '#3E2F26',
+            walnutLight: '#6B5648',
+            matcha: '#4A6B53',
+            matchaLight: '#E8F0EA',
+            brass: '#B58E58',
+            brassLight: '#F4EDE1',
+            terracotta: '#B84A39',
+            terracottaLight: '#FBECE9',
+            celadon: '#4E7D87',
+            celadonLight: '#EAF3F5',
+            indigoFrost: '#374B6E',
+            indigoFrostLight: '#EBF0F7',
+          },
+          fontFamily: {
+            serif: ['"Noto Serif TC"', 'Georgia', 'serif'],
+            sans: ['"Noto Sans TC"', '"Inter"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
 
-const defaultPacking = ["演唱會門票", "身分證件", "高鐵票", "手機充電器・行動電源", "一卡通／悠遊卡", "換洗衣物", "防曬・帽子", "雨具"];
+  <style>
+    /* 和風麻葉紋（Asanoha）極簡背景暗紋 */
+    body {
+      background-color: #F8F6F0;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%233E2F26' stroke-opacity='0.045' stroke-width='0.8'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z'/%3E%3Cpath d='M30 0V60M0 30H60M15 15L45 45M45 15L15 45'/%3E%3C/g%3E%3C/svg%3E");
+      color: #3E2F26;
+      -webkit-font-smoothing: antialiased;
+    }
 
-const gm = (q) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
-const foods = [
-  { key: "f1", label: "鹽埕/駁二", note: "10/31（六）午餐、晚餐用。", rows: [
-    ["鴨肉珍（總店）", "鴨肉飯、綜合下水湯", "五福四路258號", "10:00–20:20，週二休（部分資料寫週二、三休）", "$60–150", "10/31 有開"],
-    ["北港蔡三代筒仔米糕", "筒仔米糕＋蒸蛋湯（必比登）", "河西路167號", "13:30–21:30，週三休", "$50–100", "10/31 有開（13:30 才開）"],
-    ["港園牛肉麵", "牛肉拌麵、豬腳拌麵", "大成街55號", "10:30–20:00", "$140–200", "10/31 有開，常提早賣完"],
-    ["冬粉王", "乾冬粉、綜合冬粉湯", "七賢三路168號", "08:30–20:00", "$55–135", "10/31 有開"],
-    ["肉粽泰", "南部粽＋四神湯", "新興街289號", "07:00–21:00，不定休", "$55–85", "10/31 有開"],
-  ], links: [
-    { title: "食尚玩家：鹽埕美食 26 家", site: "supertaste.tvbs.com.tw", href: "https://supertaste.tvbs.com.tw/pack/345960" },
-    { title: "鴨肉珍 2026 攻略", site: "shin.tw", href: "https://shin.tw/kaohsiung-ya-rou-zhen/" },
-    { title: "鴨肉珍 地圖", site: "Google 地圖", href: gm("鴨肉珍 高雄市鹽埕區五福四路258號") },
-  ]},
-  { key: "f2", label: "前金/文武二街", note: "Airbnb 周邊，10/31 晚上或 11/1 早上用。", rows: [
-    ["吳記肉圓", "肉圓＋米糕＋四神湯套餐", "榮安街126號", "06:30–15:30，週日休", "約 $70", "10/31 有開；11/1（日）休"],
-    ["德記溫州餛飩", "豬油拌麵、酸辣湯餃", "自強一路92號", "11:00–23:00", "約 $100", "10/31 宵夜可去"],
-    ["月娥鴨肉", "鴨肉飯、鴨肉切盤", "自強二路72號", "10:30–19:30", "約 $100", "10/31 有開"],
-    ["晴。晨 Morning Sun", "季節水果派（外帶為主）", "文武三街190號", "13:00–20:00，週二休", "$150–300", "10/31 有開"],
-  ], links: [
-    { title: "2026 前金區美食大集合", site: "sweetday.tw", href: "https://sweetday.tw/%e5%89%8d%e9%87%91%e5%8d%80%e7%be%8e%e9%a3%9f/" },
-    { title: "吳記肉圓 地圖", site: "Google 地圖", href: gm("吳記肉圓 高雄市前金區榮安街126號") },
-  ]},
-  { key: "f3", label: "佛光山（素食）", note: "11/1（日）午餐。館內滴水坊全素，佛館週二休館。", rows: [
-    ["滴水坊・禮敬大廳", "皇帝豆麵、素食套餐", "佛陀紀念館禮敬大廳", "假日 11:00–14:30、16:30–18:30", "約 $150–250（未確認）", "11/1 有開"],
-    ["滴水坊・佛光一滴", "素食輕食，大佛景觀", "佛陀紀念館大佛下", "11:00–16:30", "未確認", "11/1 有開"],
-    ["滴水坊・雙閣樓", "素食點心、茶飲", "佛陀紀念館雙閣樓", "11:00–17:00", "未確認", "11/1 有開"],
-  ], links: [
-    { title: "滴水坊 餐廳據點", site: "waterdropteahouse.com.tw", href: "https://waterdropteahouse.com.tw/location/" },
-  ]},
-  { key: "f4", label: "旗津", note: "11/1（日）16:00 後到，黑輪攤 18:00 左右收。", rows: [
-    ["昌記旗魚黑輪", "現包現炸包蛋旗魚黑輪", "廟前路131號", "只開週六、日 11:00–18:00", "5 支約 $60–70", "11/1 有開，要早點去"],
-    ["旗津旗魚王", "旗魚黑輪、烤小卷", "廟前路26號", "週六 09:00–20:30、週日 09:00–18:30，平日休", "黑輪 $25/支", "11/1 有開"],
-    ["旗津老字號烤小卷", "炭烤現剖小卷", "廟前路9號", "週二至日 12:00–20:00，週一 16:00–20:00", "$120–130/尾", "11/1 有開"],
-    ["萬三小吃部", "白灼小卷、海鮮熱炒（晚餐）", "中洲二路162號", "約 10:30–20:30", "約 $350/人", "11/1 有開"],
-  ], links: [
-    { title: "萬三小吃部", site: "cncn.com", href: "https://m.cncn.com/meishi/taiwan/store/2297" },
-    { title: "昌記旗魚黑輪 地圖", site: "Google 地圖", href: gm("旗津昌記旗魚黑輪 高雄市旗津區廟前路131號") },
-    { title: "旗津旗魚王 地圖", site: "Google 地圖", href: gm("旗津旗魚王 高雄市旗津區廟前路26號") },
-    { title: "旗津老字號烤小卷 地圖", site: "Google 地圖", href: gm("旗津老字號烤小卷 高雄市旗津區廟前路9號") },
-  ]},
-  { key: "f5", label: "旗山/內門", note: "11/2 是週一，旗山老街很多店週一休。午餐建議在野森園區內解決。", rows: [
-    ["枝仔冰城 旗山總店", "香蕉船、芋頭聖代、香蕉冰", "旗山區中山路109號", "09:00–20:30", "$50–150", "11/2 有開，14:15 回旗山轉車可吃"],
-    ["旗山秀明豬心冬粉", "豬心冬粉（必比登）", "旗山區永平街41號", "08:30–15:30，週一休", "約 $90", "11/2（一）休息"],
-    ["旗山老街陳麵線羹", "麵線羹", "旗山區中山路76號", "週二至五 07:15–13:30，週一休", "$45–50", "11/2（一）休息"],
-  ], links: [
-    { title: "食尚玩家：旗山老街", site: "supertaste.tvbs.com.tw", href: "https://supertaste.tvbs.com.tw/pack/333093" },
-    { title: "枝仔冰城旗山總店 地圖", site: "Google 地圖", href: gm("枝仔冰城 旗山總店 高雄市旗山區中山路109號") },
-  ]},
-  { key: "f6", label: "愛河/宵夜", note: "稻芯旅店駁二愛河館附近（鹽埕區）。", rows: [
-    ["鹽埕埔夜市（駁二夜市）", "炸黑輪、QQ蛋、滷味", "建國四路兩側", "只開週六 約 17:00–23:00", "$30–100/樣", "只有 10/31 能去"],
-    ["五十年杏仁茶", "熱杏仁茶＋油條、餐包", "瀨南街223號", "18:00 起", "約 $40–80", "每晚可去"],
-    ["寶仔豆乳雞", "現炸豆乳雞", "大公路32號", "17:00 起到深夜", "約 $60–150", "每晚可去"],
-  ], links: [
-    { title: "鹽埕埔夜市", site: "tonightmarkets.com", href: "https://tonightmarkets.com/night-markets/yanchengpu-night-market" },
-    { title: "鹽埕街頭小吃地圖", site: "hello-stay.com", href: "https://www.hello-stay.com/blog/yancheng-snacks-guide" },
-  ]},
-  { key: "f7", label: "蓮池潭/果貿", note: "11/3 是週二，劉家燒雞、豫湘、美華都休。", rows: [
-    ["美紅豆漿", "燒餅夾酸菜", "左營區果峰街5號", "04:30–12:00，週三休", "$30–80", "11/3 有開（早上）"],
-    ["嚴記燒餅舖", "老麵燒餅（多為素）", "左營區果峰街12巷8號", "05:30–13:00，週一休，賣完為止", "$18–25", "11/3 有開"],
-    ["福州小館", "豬腳麵、水餃", "左營區果峰街34號", "11:00–19:00", "約 $100–150", "11/3 午餐可去"],
-    ["三牛牛肉麵", "清燉／紅燒牛肉麵", "左營區勝利路85號", "11:00–20:30（2019 資料）", "約 $150–200", "出發前再確認"],
-    ["劉家桂花燒雞", "桂花燒雞", "左營區果峰街47巷21號", "08:30–19:00，週二休", "未確認", "11/3（二）休息"],
-  ], links: [
-    { title: "食尚玩家：果貿眷村小吃", site: "supertaste.tvbs.com.tw", href: "https://supertaste.tvbs.com.tw/pack/329964" },
-    { title: "果貿美食走讀", site: "ihappyday.tw", href: "https://ihappyday.tw/blog/post/lotusponddistrict-1" },
-    { title: "蓮池潭美食懶人包", site: "inmap.tw", href: "https://inmap.tw/archives/39982" },
-  ]},
-  { key: "f8", label: "高鐵伴手禮", note: "11/3 搭車前一次買齊。", rows: [
-    ["舊振南 左營高鐵店", "鳳梨酥、綠豆椪", "高鐵路105號2樓", "官網沒寫時間，跟車站營運", "盒裝約 $300 起（未確認）", "出發前打 07-862-8661 確認"],
-  ], links: [
-    { title: "舊振南 據點", site: "jzn.com.tw", href: "https://www.jzn.com.tw/location" },
-    { title: "左營高鐵站美食與伴手禮地圖", site: "kafu.tw", href: "https://kafu.tw/zuoying-station-food/" },
-  ]},
-];
+    /* 書冊陰影與柔和過渡 */
+    .book-card {
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .book-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px -8px rgba(62, 47, 38, 0.14);
+      border-color: #B58E58;
+    }
 
+    /* 客製化捲軸 */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #EFECE3;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C4B6A6;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #8D7B6C;
+    }
 
-const DAYMAP={d1:"駁二藝術特區 高雄",d2:"佛陀紀念館",d3:"野森動物學校 內門",d4:"蓮池潭 龍虎塔"};
-const DAYDATE={d1:"10/31",d2:"11/1",d3:"11/2",d4:"11/3"};
-const SPOT=[[/駁二/,"駁二藝術特區"],[/流行音樂中心/,"高雄流行音樂中心"],[/鹽埕/,"鹽埕區 高雄"],[/佛陀紀念館/,"佛陀紀念館"],[/鼓山渡輪/,"鼓山輪渡站"],[/旗後砲台/,"旗後砲台"],[/旗山轉運/,"旗山轉運站"],[/農會\(內門\)/,"內門區農會"],[/野森/,"野森動物學校"],[/龍虎塔/,"蓮池潭 龍虎塔"],[/果貿/,"果貿社區 左營"],[/愛河/,"愛河 高雄"],[/台北車站/,"台北車站"],[/左營站|左營 \d/,"高鐵左營站"],[/漢神巨蛋/,"漢神巨蛋"]];
-const gq=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
-const KEY="ks-trip-site-2026";let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
-S=S||{checks:{},packing:defaultPacking.slice()};todos.forEach(t=>{if(!(t.id in S.checks))S.checks[t.id]=t.init});
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-// hero fx
-for(let i=0;i<50;i++){const e=document.createElement("i");e.style.left=Math.random()*100+"%";e.style.top=Math.random()*45+"%";e.style.animationDelay=Math.random()*3+"s";$("stars").appendChild(e)}
-["♪","♫","♬","🎤","♩"].forEach((n,i)=>{for(let k=0;k<2;k++){const e=document.createElement("span");e.textContent=n;e.style.left=(8+Math.random()*84)+"%";e.style.animationDelay=(i*1.3+k*3.5)+"s";$("notes").appendChild(e)}});
-const DEP=new Date("2026-10-31T09:31:00+08:00");
-function tick(){let d=DEP-Date.now();if(d<=0){$("cdlab").textContent="出發囉！旅途愉快 🎉";d=0}
-const p=n=>String(n).padStart(2,"0");$("cdd").textContent=Math.floor(d/864e5);$("cdh").textContent=p(Math.floor(d/36e5)%24);$("cdm").textContent=p(Math.floor(d/6e4)%60);$("cds").textContent=p(Math.floor(d/1e3)%60)}
-tick();setInterval(tick,1000);
-// days
-let cur="d1";const open={};
-function renderDay(){const d=days.find(x=>x.key===cur);
-$("tabs").innerHTML=days.map(x=>`<button class="tab ${x.key===cur?"on":""}" data-k="${x.key}"><b>${x.label.split(" ")[0]}</b><small>週${x.label.split(" ")[1]}・${x.title.split("・")[0]}</small></button>`).join("");
-const done=d.items.filter(i=>S.checks[i.id]).length;$("dtitle").textContent=d.title;$("dcount").textContent=`完成 ${done}/${d.items.length}`;$("dprog").style.width=done/d.items.length*100+"%";
-$("tl").innerHTML=d.items.map((i,n)=>{const sp=SPOT.find(s=>s[0].test(i.text));return `<div class="ev ${S.checks[i.id]?"done":""}" style="animation-delay:${n*60}ms"><span class="dot"></span><div class="box"><div class="row" data-c="${i.id}"><span class="time">${esc(i.time)}</span><span class="txt">${esc(i.text)}${sp?`<a class="maplink" target="_blank" href="${gq(sp[1])}" onclick="event.stopPropagation()">📍地圖</a>`:""}</span><span class="chk"></span></div>${i.transit?`<button class="tbtn" data-t="${i.id}">${open[i.id]?"收起交通細節 ▲":"🚇 交通細節 ▼"}</button><div class="tr ${open[i.id]?"open":""}"><div>${i.transit.map(t=>`<div class="st"><b>${esc(t.title)}</b>${esc(t.detail)}</div>`).join("")}</div></div>`:""}</div></div>`}).join("");
-$("dmap").src="https://maps.google.com/maps?q="+encodeURIComponent(DAYMAP[cur])+"&z=14&output=embed"}
-$("tabs").onclick=e=>{const b=e.target.closest(".tab");if(b){cur=b.dataset.k;renderDay()}};
-$("tl").onclick=e=>{const t=e.target.closest("[data-t]");if(t){open[t.dataset.t]=!open[t.dataset.t];t.textContent=open[t.dataset.t]?"收起交通細節 ▲":"🚇 交通細節 ▼";t.nextElementSibling.classList.toggle("open");return}
-const r=e.target.closest("[data-c]");if(r){S.checks[r.dataset.c]=!S.checks[r.dataset.c];save();renderDay()}};
-// auto select today's tab during trip
-{const t=new Date(Date.now()+8*36e5).toISOString().slice(5,10);const m={"10-31":"d1","11-01":"d2","11-02":"d3","11-03":"d4"};if(m[t])cur=m[t]}
-renderDay();
-// bus
-const BUS=[["08:00","09:23"],["08:30","09:43"],["09:00","10:13"],["09:30","10:33"],["10:00","11:03"],["10:30","11:33"],["11:00","12:03"],["11:30","12:43"],["12:00","13:13"],["13:00","13:43"],["14:00","14:43"],["15:00","16:03"],["15:30","16:33"],["16:00","17:03"],["16:50","17:43"],["17:50","18:33"]];
-const MINE=["11:00","14:43"];let bcol=0,mineOnly=false;
-function renderBus(){const now=new Date(Date.now()+8*36e5);const hm=now.toISOString().slice(11,16);$("clock").textContent="台灣時間現在 "+hm;
-const list=BUS.map(r=>r[bcol]);const nx=list.find(t=>t>hm);
-$("busg").innerHTML=list.filter(t=>!mineOnly||t===MINE[bcol]).map(t=>`<div class="box ${t===MINE[bcol]?"mine":""} ${t===nx?"next":""} ${t<=hm?"past":""}"><b>${t}</b>${t===MINE[bcol]?'<span class="tag g">我們搭</span>':t===nx?'<span class="tag">下一班</span>':""}</div>`).join("")}
-document.querySelectorAll("[data-b]").forEach(b=>b.onclick=()=>{bcol=+b.dataset.b;document.querySelectorAll("[data-b]").forEach(x=>x.classList.toggle("on",x===b));renderBus()});
-$("mineOnly").onclick=e=>{mineOnly=!mineOnly;e.target.classList.toggle("on",mineOnly);renderBus()};renderBus();setInterval(renderBus,30000);
-// todos & packing
-function renderTodo(){$("todos").innerHTML=todos.map(t=>`<div class="box item ${S.checks[t.id]?"done":""}" data-c="${t.id}"><span class="chk"></span><span class="t">${esc(t.text)}</span></div>`).join("")}
-$("todos").onclick=e=>{const r=e.target.closest("[data-c]");if(r){S.checks[r.dataset.c]=!S.checks[r.dataset.c];save();renderTodo()}};renderTodo();
-function renderPack(){const n=S.packing.filter(p=>S.checks["p:"+p]).length;$("packc").textContent=`已打包 ${n} / ${S.packing.length}`;
-$("packs").innerHTML=S.packing.map((p,i)=>`<div class="box item ${S.checks["p:"+p]?"done":""}" data-p="${esc(p)}"><span class="chk"></span><span class="t">${esc(p)}</span><button class="x" data-i="${i}" aria-label="移除">✕</button></div>`).join("")}
-$("packs").onclick=e=>{const x=e.target.closest("[data-i]");if(x){S.packing.splice(+x.dataset.i,1);save();renderPack();return}const r=e.target.closest("[data-p]");if(r){const k="p:"+r.dataset.p;S.checks[k]=!S.checks[k];save();renderPack()}};
-const addP=()=>{const v=$("newp").value.trim();if(v){S.packing.push(v);$("newp").value="";save();renderPack()}};$("addp").onclick=addP;$("newp").onkeydown=e=>{if(e.key==="Enter")addP()};
-$("resetp").onclick=()=>{if(confirm("還原預設行李清單？")){S.packing=defaultPacking.slice();save();renderPack()}};renderPack();
-// food
-let fArea="all",fDay="all";const FD=["10/31","11/1","11/2","11/3"];
-function status(s){if(/休息/.test(s))return"no";if(/確認/.test(s))return"warn";return"ok"}
-function renderFood(){$("fareas").innerHTML=`<button class="chip ${fArea==="all"?"on":""}" data-a="all">全部地區</button>`+foods.map(f=>`<button class="chip ${fArea===f.key?"on":""}" data-a="${f.key}">${f.label}</button>`).join("");
-$("fdays").innerHTML=`<button class="chip ${fDay==="all"?"on":""}" data-d="all">全部日期</button>`+FD.map(d=>`<button class="chip ${fDay===d?"on":""}" data-d="${d}">${d}</button>`).join("");
-const areas=foods.filter(f=>fArea==="all"||f.key===fArea);let cards=[];
-areas.forEach(f=>f.rows.forEach(r=>{const txt=r[5]+f.note;if(fDay==="all"||txt.includes(fDay)||(fDay==="11/3"&&f.key==="f8"))cards.push([f,r])}));
-$("fnote").style.display=fArea==="all"?"none":"";$("fnote").textContent=(foods.find(f=>f.key===fArea)||{}).note||"";
-$("foods").innerHTML=cards.map(([f,r],i)=>`<div class="box food" style="animation-delay:${i*40}ms"><span class="area">${f.label}</span><h4>${esc(r[0])}<span class="badge ${status(r[5])}">${status(r[5])==="no"?"休":status(r[5])==="warn"?"待確認":"有開"}</span></h4><div class="sig">🍜 ${esc(r[1])}</div><p>🕒 ${esc(r[3])}</p><p>💰 ${esc(r[4])}</p><p>📅 ${esc(r[5])}</p><div class="act"><a target="_blank" href="${gq(r[0]+" 高雄市"+r[2])}">📍 Google 地圖</a><span style="color:var(--mut)">${esc(r[2])}</span></div></div>`).join("")||'<p class="lead">這個條件沒有店家。</p>';
-$("flinks").innerHTML=areas.flatMap(f=>f.links).map(l=>`<a target="_blank" href="${l.href}">${esc(l.title)}<small>${esc(l.site)}</small></a>`).join("")}
-$("fareas").onclick=e=>{const b=e.target.closest("[data-a]");if(b){fArea=b.dataset.a;renderFood()}};$("fdays").onclick=e=>{const b=e.target.closest("[data-d]");if(b){fDay=b.dataset.d;renderFood()}};renderFood();
-// reveal & nav
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)x.target.classList.add("in")}),{threshold:.08});document.querySelectorAll(".reveal").forEach(e=>io.observe(e));
-const secs=[...document.querySelectorAll("main section")];addEventListener("scroll",()=>{let c=secs[0].id;secs.forEach(s=>{if(s.getBoundingClientRect().top<120)c=s.id});document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+c))},{passive:true});
-</script></body></html>
+    /* 隱藏水平捲動條但維持可滑動 */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* 書籍跨頁中線效果（桌面版） */
+    @media (min-width: 768px) {
+      .book-spine {
+        background-image: linear-gradient(90deg, rgba(62,47,38,0) 0%, rgba(62,47,38,0.06) 49%, rgba(62,47,38,0.12) 50%, rgba(62,47,38,0.04) 51%, rgba(62,47,38,0) 100%);
+      }
+    }
+  </style>
+</head>
+<body class="font-sans min-h-screen flex flex-col selection:bg-brassLight selection:text-walnut">
+
+  <!-- 頂部蔦屋茶屋書腰橫幅 -->
+  <div class="bg-walnut text-washi text-xs tracking-widest py-2 px-4 border-b border-brass/40">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-brass"></span>
+        <span class="font-serif">BOOK &amp; CAFE｜編譯和食・內場實務指南</span>
+      </div>
+      <div class="flex items-center gap-3 text-[11px] text-washi/80">
+        <span>全品項 41 道</span>
+        <span>•</span>
+        <span>5 大站區</span>
+        <span>•</span>
+        <span>8 台冰箱配置</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 主導覽列與品牌識別 -->
+  <header class="sticky top-0 z-30 bg-washi/95 backdrop-blur-md border-b border-walnut/10 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <!-- 品牌雙識別 Logo -->
+      <div class="flex items-center gap-3.5">
+        <div class="w-11 h-11 rounded-xl bg-walnut text-washi flex items-center justify-center shadow-md border border-brass/50 shrink-0">
+          <!-- 蔦屋 T 字書脊格柵 × 茶屋印章 SVG -->
+          <svg viewBox="0 0 44 44" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Brand Logo">
+            <rect x="4" y="5" width="36" height="5" rx="1.2" fill="#B58E58" />
+            <rect x="19.5" y="12" width="5" height="27" rx="1.2" fill="#F8F6F0" />
+            <rect x="7" y="14" width="9" height="10" rx="1.5" stroke="#85A98F" stroke-width="1.6" />
+            <text x="11.5" y="21.5" text-anchor="middle" fill="#85A98F" font-size="7" font-family="Noto Serif TC, serif" font-weight="700">茶</text>
+            <rect x="28" y="26" width="9" height="10" rx="1.5" stroke="#B58E58" stroke-width="1.6" />
+            <text x="32.5" y="33.5" text-anchor="middle" fill="#B58E58" font-size="7" font-family="Noto Serif TC, serif" font-weight="700">屋</text>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="font-serif text-lg sm:text-xl font-bold tracking-wider text-walnut">WIRED CHAYA 茶屋</h1>
+            <span class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-matchaLight text-matcha border border-matcha/20">內場新人手冊</span>
+          </div>
+          <p class="text-xs text-walnutLight tracking-wide mt-0.5">TSUTAYA BOOKSTORE 蔦屋書店和風美學・標準作業與客製紅線</p>
+        </div>
+      </div>
+
+      <!-- 右側工具按鈕 -->
+      <div class="flex flex-wrap items-center gap-2 self-end sm:self-auto">
+        <a href="https://www.tsutaya.com.tw/wired/images/menu/2607_WiredChaya.pdf" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-xl text-xs font-medium bg-matchaLight hover:bg-matcha hover:text-washi text-matcha border border-matcha/30 transition flex items-center gap-1.5" title="開啟台灣蔦屋 WIRED CHAYA 官方菜單 PDF">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+          <span>官網菜單 PDF</span>
+        </a>
+        <label class="px-3 py-2 rounded-xl text-xs font-medium bg-brass text-washi hover:bg-walnut transition flex items-center gap-1.5 shadow-sm cursor-pointer" title="選取 封存.zip 或多個 PNG/JPG 截圖，自動依檔名精準配對貼上">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5"/></svg>
+          <span>匯入截圖 ZIP / 多圖</span>
+          <input id="inputZipOrImages" type="file" accept=".zip,application/zip,image/*" multiple class="hidden" />
+        </label>
+        <button id="btnToggleSpace" type="button" class="px-3 py-2 rounded-xl text-xs font-medium bg-washiDark hover:bg-brassLight text-walnut border border-walnut/15 transition flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-matcha" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"/></svg>
+          <span>空間與冰箱</span>
+        </button>
+        <button id="btnExportJson" type="button" class="px-3 py-2 rounded-xl text-xs font-medium bg-white hover:bg-brassLight text-walnut border border-walnut/15 transition flex items-center gap-1.5" title="匯出 SOP 筆記、冰箱配置與圖片備份">
+          <svg class="w-4 h-4 text-brass" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"/></svg>
+          <span class="hidden sm:inline">匯出備份</span>
+        </button>
+        <label class="px-3 py-2 rounded-xl text-xs font-medium bg-white hover:bg-brassLight text-walnut border border-walnut/15 transition flex items-center gap-1.5 cursor-pointer" title="匯入先前備份的 JSON 檔案">
+          <svg class="w-4 h-4 text-matcha" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5"/></svg>
+          <span class="hidden sm:inline">還原備份</span>
+          <input id="inputImportJson" type="file" accept="application/json" class="hidden" />
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主要內容區 -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+
+    <!-- 截圖一鍵自動配對提示橫幅（未匯入圖片時顯示） -->
+    <section id="zipBanner" class="bg-gradient-to-r from-brassLight via-washi to-matchaLight/60 rounded-2xl border border-brass/35 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-sm">
+      <div class="flex items-start gap-3">
+        <span class="text-xl mt-0.5">📸</span>
+        <div class="text-xs text-walnut leading-relaxed">
+          <p class="font-bold text-sm">已建立「封存.zip + 蒸飯補圖」全 41 道檔名精準對照表</p>
+          <p class="text-walnutLight mt-0.5">點擊右側按鈕直接選取你準備好的 <code class="px-1.5 py-0.5 bg-white rounded border border-walnut/10 font-mono">封存.zip</code>（或一次全選所有 PNG/JPG 截圖），系統會自動依檔名貼到全部 41 張對應的餐點卡片上！</p>
+        </div>
+      </div>
+      <label class="px-4 py-2.5 rounded-xl bg-walnut hover:bg-walnutLight text-washi text-xs font-medium transition cursor-pointer text-center shrink-0 shadow-sm">
+        立即選取圖片 / ZIP 自動貼圖
+        <input id="inputZipBanner" type="file" accept=".zip,application/zip,image/*" multiple class="hidden" />
+      </label>
+    </section>
+
+    <!-- 區塊一：廚房五大站區 & 八台冰箱配置（可折疊面板） -->
+    <section id="kitchenSpacePanel" class="bg-white/85 backdrop-blur-sm rounded-2xl border border-walnut/12 shadow-sm overflow-hidden">
+      <div class="p-4 sm:p-5 border-b border-walnut/10 bg-gradient-to-r from-washiDark/70 to-white flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="font-serif text-base sm:text-lg font-bold text-walnut flex items-center gap-2">
+            <span class="w-1.5 h-5 rounded-full bg-matcha inline-block"></span>
+            廚房空間動線・五大站區與八台冰箱配置
+          </h2>
+          <p class="text-xs text-walnutLight mt-0.5">點擊站區卡片可快速篩選負責餐點；點擊任一冰箱格子可記錄存放物料</p>
+        </div>
+        <button id="btnCollapseSpace" type="button" class="text-xs text-walnutLight hover:text-walnut px-2.5 py-1 rounded-lg bg-washiDark/70">收合面板 ▲</button>
+      </div>
+
+      <div class="p-4 sm:p-5 space-y-5">
+        <!-- 五大站區 -->
+        <div>
+          <div class="text-xs font-semibold tracking-wider text-walnutLight uppercase mb-2.5">廚房五大站區分工（點擊篩選）</div>
+          <div id="stationCardsGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5">
+            <!-- JS 動態生成 -->
+          </div>
+        </div>
+
+        <!-- 八台冰箱配置：左四冷藏、右四冷凍 -->
+        <div class="pt-3 border-t border-walnut/10">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div class="text-xs font-semibold tracking-wider text-walnutLight uppercase">八台冰箱分區配置（左冷藏・右冷凍）</div>
+            <div class="flex items-center gap-3 text-[11px]">
+              <span class="flex items-center gap-1.5 text-celadon font-medium"><span class="w-2.5 h-2.5 rounded-sm bg-celadon"></span>左側 4 台：冷藏冰箱</span>
+              <span class="flex items-center gap-1.5 text-indigoFrost font-medium"><span class="w-2.5 h-2.5 rounded-sm bg-indigoFrost"></span>右側 4 台：冷凍冰箱</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <!-- 左側 4 台冷藏 -->
+            <div class="rounded-xl bg-celadonLight/60 border border-celadon/25 p-3">
+              <div class="text-xs font-bold text-celadon mb-2 flex items-center justify-between">
+                <span>❄️ 左側冷藏區（Chiller L1 – L4）</span>
+                <span class="text-[11px] font-normal opacity-80">0°C ~ 4°C</span>
+              </div>
+              <div id="fridgeLeftGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-2"></div>
+            </div>
+            <!-- 右側 4 台冷凍 -->
+            <div class="rounded-xl bg-indigoFrostLight/60 border border-indigoFrost/25 p-3">
+              <div class="text-xs font-bold text-indigoFrost mb-2 flex items-center justify-between">
+                <span>🧊 右側冷凍區（Freezer R1 – R4）</span>
+                <span class="text-[11px] font-normal opacity-80">-18°C 以下</span>
+              </div>
+              <div id="fridgeRightGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊二：搜尋列、分類書籤與紅線快篩 -->
+    <section class="bg-white/90 rounded-2xl border border-walnut/12 shadow-sm p-4 sm:p-5 space-y-4">
+      <!-- 搜尋與站區下拉 -->
+      <div class="flex flex-col md:flex-row gap-3">
+        <div class="relative flex-1">
+          <svg class="w-4 h-4 text-walnutLight absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/></svg>
+          <input id="searchInput" type="text" placeholder="搜尋餐點名稱、食材（如：酪梨、明太子、鮭魚、鹽昆布）或客製規則..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-washi border border-walnut/15 text-sm text-walnut placeholder:text-walnutLight/60 focus:outline-none focus:ring-2 focus:ring-brass/50 focus:border-brass transition" />
+        </div>
+        <div class="flex items-center gap-2">
+          <select id="stationSelect" class="flex-1 md:w-44 px-3.5 py-2.5 rounded-xl bg-washi border border-walnut/15 text-sm text-walnut focus:outline-none focus:ring-2 focus:ring-brass/50">
+            <option value="ALL">全部站區（5 區）</option>
+            <option value="甜點區">甜點區</option>
+            <option value="炸檯麵區">炸檯麵區</option>
+            <option value="鐵板火鍋區">鐵板火鍋區</option>
+            <option value="前台傳菜區">前台傳菜區</option>
+            <option value="洗碗區">洗碗區</option>
+          </select>
+          <button id="btnResetFilters" type="button" class="px-3.5 py-2.5 rounded-xl text-xs font-medium bg-washiDark hover:bg-brassLight text-walnut border border-walnut/15 transition whitespace-nowrap">
+            重設篩選
+          </button>
+        </div>
+      </div>
+
+      <!-- 四大分類書籤 -->
+      <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+        <!-- JS 動態生成 -->
+      </div>
+
+      <!-- 快速紅線檢核標籤 -->
+      <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-walnut/10">
+        <span class="text-xs font-medium text-walnutLight mr-1">快速紅線排查：</span>
+        <button type="button" data-chip="noCustom" class="quick-chip px-3 py-1.5 rounded-full text-xs font-medium bg-white border border-terracotta/30 text-terracotta hover:bg-terracottaLight transition">
+          🚫 不可客製／固定熟度
+        </button>
+        <button type="button" data-chip="refill" class="quick-chip px-3 py-1.5 rounded-full text-xs font-medium bg-white border border-brass/40 text-walnut hover:bg-brassLight transition">
+          🥣 續醬／加購規則
+        </button>
+        <button type="button" data-chip="veg" class="quick-chip px-3 py-1.5 rounded-full text-xs font-medium bg-white border border-matcha/35 text-matcha hover:bg-matchaLight transition">
+          🌿 蔬食／全素注意
+        </button>
+        <button type="button" data-chip="layered" class="quick-chip px-3 py-1.5 rounded-full text-xs font-medium bg-white border border-celadon/35 text-celadon hover:bg-celadonLight transition">
+          🍱 由底至頂依序組裝
+        </button>
+      </div>
+    </section>
+
+    <!-- 篩選結果統計 -->
+    <div class="flex items-center justify-between px-1">
+      <p id="resultCount" class="text-xs sm:text-sm text-walnutLight font-medium">顯示 41 / 41 道餐點</p>
+      <p class="text-xs text-walnutLight hidden sm:block">點擊任一餐點卡片，開啟書籍跨頁式 SOP 與照片管理視窗</p>
+    </div>
+
+    <!-- 區塊三：餐點卡片網格 -->
+    <section id="menuGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5">
+      <!-- JS 動態渲染 -->
+    </section>
+
+    <!-- 空狀態提示 -->
+    <div id="emptyState" class="hidden bg-white/80 rounded-2xl border border-dashed border-walnut/25 p-10 text-center space-y-3">
+      <div class="text-3xl">🍵</div>
+      <h3 class="font-serif text-base font-bold text-walnut">找不到符合條件的餐點</h3>
+      <p class="text-xs text-walnutLight">請嘗試清除搜尋關鍵字或切換其他站區與紅線條件。</p>
+      <button id="btnEmptyReset" type="button" class="px-4 py-2 rounded-xl bg-walnut text-washi text-xs font-medium hover:bg-walnutLight transition">顯示全部 41 道餐點</button>
+    </div>
+
+    <!-- 鍋物與兒童餐共通規則備忘卡 -->
+    <section class="bg-washiDark/70 rounded-2xl border border-walnut/12 p-4 sm:p-5 grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div class="bg-white/80 rounded-xl p-4 border border-walnut/10">
+        <h3 class="font-serif font-bold text-sm text-walnut flex items-center gap-2 mb-2">
+          <span class="px-2 py-0.5 rounded bg-terracottaLight text-terracotta text-xs">共通規則</span>
+          鍋物類必背規範
+        </h3>
+        <ul class="text-xs text-walnutLight space-y-1.5 list-disc pl-4 leading-relaxed">
+          <li><strong class="text-walnut">「單點火鍋肉盤」</strong>可選擇：雞肉（<span class="text-terracotta font-medium">只有純雞肉，無雞肉丸／蔥段</span>）、豬肉。</li>
+          <li><strong class="text-walnut">火鍋湯加湯</strong>：一律都是加<span class="text-terracotta font-medium">高湯（含鰹魚露）</span>，素食或不吃魚者須特別留意。</li>
+        </ul>
+      </div>
+      <div class="bg-white/80 rounded-xl p-4 border border-walnut/10">
+        <h3 class="font-serif font-bold text-sm text-walnut flex items-center gap-2 mb-2">
+          <span class="px-2 py-0.5 rounded bg-brassLight text-walnut text-xs">共通規則</span>
+          兒童套餐必背規範（均一價 280 元）
+        </h3>
+        <ul class="text-xs text-walnutLight space-y-1.5 list-disc pl-4 leading-relaxed">
+          <li>僅限 <strong class="text-terracotta">12 歲以下</strong>點購；固定搭配<strong class="text-walnut">柳橙汁</strong>；布丁與飲料<strong class="text-terracotta">無法後上</strong>。</li>
+          <li>水果的優格可以不要（因只有一小點，<strong class="text-terracotta">優格無法另放</strong>）；漢堡排醬可以不要、可以另放，<strong class="text-terracotta">無法醬多</strong>。</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer class="mt-8 border-t border-walnut/10 bg-washiDark/60 py-5 px-4 text-center text-xs text-walnutLight">
+    <p class="font-serif tracking-wider text-walnut">WIRED CHAYA 茶屋 × TSUTAYA BOOKSTORE 蔦屋書店｜內場新人訓練手冊</p>
+    <p class="mt-1 opacity-80">所有編輯之 SOP 步驟與冰箱存放筆記，可透過右上角「匯出備份」保存為 JSON 檔案，方便交接與跨裝置還原。</p>
+  </footer>
+
+  <!-- =========================================================
+       書籍跨頁式餐點詳情彈窗（Dish Detail Book-Spread Modal）
+       ========================================================= -->
+  <div id="dishModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-5 bg-walnut/60 backdrop-blur-sm">
+    <div class="relative w-full max-w-4xl max-h-[92vh] bg-washi rounded-2xl shadow-2xl border border-brass/40 overflow-hidden flex flex-col">
+      <!-- 彈窗頂部列 -->
+      <div class="flex items-center justify-between px-4 sm:px-6 py-3 bg-walnut text-washi border-b border-brass/30 shrink-0">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span id="modalCategoryBadge" class="text-[11px] px-2.5 py-0.5 rounded-full bg-brass/25 text-brassLight border border-brass/40 shrink-0">分類</span>
+          <h2 id="modalTitle" class="font-serif text-base sm:text-lg font-bold truncate">餐點名稱</h2>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="btnPrevDish" type="button" class="p-1.5 rounded-lg hover:bg-white/10 text-washi/80 hover:text-washi transition" title="上一道餐點">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/></svg>
+          </button>
+          <button id="btnNextDish" type="button" class="p-1.5 rounded-lg hover:bg-white/10 text-washi/80 hover:text-washi transition" title="下一道餐點">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+          </button>
+          <button id="btnCloseModal" type="button" class="ml-1 p-1.5 rounded-lg hover:bg-white/10 text-washi/80 hover:text-washi transition" title="關閉視窗">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- 書籍雙頁內容 -->
+      <div class="overflow-y-auto flex-1 grid grid-cols-1 md:grid-cols-2 book-spine">
+        <!-- 左頁：視覺圖片、站區與紅線警語 -->
+        <div class="p-5 sm:p-6 space-y-4 border-b md:border-b-0 md:border-r border-walnut/10">
+          <!-- 圖片預覽框 -->
+          <div class="relative aspect-[4/3] w-full rounded-xl overflow-hidden bg-washiDark border border-walnut/15 shadow-inner flex items-center justify-center">
+            <img id="modalCustomImg" src="" alt="餐點實拍圖" class="hidden w-full h-full object-cover" />
+            <div id="modalArtContainer" class="w-full h-full"></div>
+            <span id="modalStationTag" class="absolute top-3 left-3 px-2.5 py-1 rounded-lg text-xs font-semibold bg-walnut/85 text-washi backdrop-blur-sm shadow">站區</span>
+          </div>
+
+          <!-- 上傳實拍照片工具列 -->
+          <div class="flex flex-wrap items-center justify-between gap-2 bg-white/80 rounded-xl p-3 border border-walnut/10">
+            <div class="text-xs text-walnutLight">
+              <span class="font-medium text-walnut">餐點實拍圖：</span>支援單張更換出餐實拍照
+            </div>
+            <div class="flex items-center gap-2">
+              <label class="px-3 py-1.5 rounded-lg bg-matcha text-washi text-xs font-medium hover:bg-matcha/90 transition cursor-pointer">
+                更換此圖
+                <input id="inputDishPhoto" type="file" accept="image/*" class="hidden" />
+              </label>
+              <button id="btnRemovePhoto" type="button" class="hidden px-2.5 py-1.5 rounded-lg bg-washiDark text-walnutLight hover:text-terracotta text-xs font-medium transition">恢復插圖</button>
+            </div>
+          </div>
+
+          <!-- 客製化紅線與注意事項 -->
+          <div id="modalAlertsBox" class="hidden rounded-xl bg-terracottaLight border border-terracotta/30 p-4 space-y-1.5">
+            <div class="text-xs font-bold text-terracotta flex items-center gap-1.5">
+              <span>⚠️ 客製化紅線・現場必背提醒</span>
+            </div>
+            <ul id="modalAlertsList" class="text-xs text-walnut space-y-1 list-disc pl-4 leading-relaxed"></ul>
+          </div>
+
+          <!-- 續醬與加購規則 -->
+          <div id="modalRefillBox" class="hidden rounded-xl bg-brassLight/80 border border-brass/35 p-3.5 space-y-1">
+            <div class="text-xs font-bold text-walnut">🥣 續醬／加購規則</div>
+            <p id="modalRefillText" class="text-xs text-walnutLight leading-relaxed"></p>
+          </div>
+        </div>
+
+        <!-- 右頁：標準食材、組裝順序與 SOP 編輯 -->
+        <div class="p-5 sm:p-6 space-y-5 bg-white/40">
+          <!-- 由底至頂組裝順序（蒸飯類專屬） -->
+          <div id="modalLayersBox" class="hidden rounded-xl bg-celadonLight/70 border border-celadon/30 p-4 space-y-2">
+            <div class="text-xs font-bold text-celadon flex items-center gap-1.5">
+              <span>🍱 由底至頂組裝順序（不可顛倒）</span>
+            </div>
+            <ol id="modalLayersList" class="text-xs text-walnut space-y-1 list-decimal pl-4 leading-relaxed font-medium"></ol>
+          </div>
+
+          <!-- 完整原材料細項 -->
+          <div>
+            <h3 class="font-serif text-sm font-bold text-walnut border-b border-walnut/15 pb-1.5 mb-2.5">標準原材料與配料細項</h3>
+            <ul id="modalIngredientsList" class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs text-walnut"></ul>
+          </div>
+
+          <!-- 製作方法 SOP（可編輯補填） -->
+          <div class="space-y-2 pt-2 border-t border-walnut/10">
+            <div class="flex items-center justify-between">
+              <label for="modalSopInput" class="font-serif text-sm font-bold text-walnut">📝 製作方法與出餐 SOP（後續補填）</label>
+              <span class="text-[11px] text-walnutLight">可記錄火候、秒數、擺盤細節</span>
+            </div>
+            <textarea id="modalSopInput" rows="5" placeholder="例如：&#10;1. 備料與預熱步驟...&#10;2. 烹調時間 / 溫度標準...&#10;3. 出餐擺盤與喊單提醒..." class="w-full rounded-xl bg-white border border-walnut/20 p-3 text-xs sm:text-sm text-walnut placeholder:text-walnutLight/50 focus:outline-none focus:ring-2 focus:ring-matcha/40 focus:border-matcha leading-relaxed"></textarea>
+            <div class="flex justify-end">
+              <button id="btnSaveSop" type="button" class="px-4 py-2 rounded-xl bg-walnut hover:bg-walnutLight text-washi text-xs font-medium shadow-sm transition">
+                儲存此餐點 SOP
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       冰箱存放編輯彈窗（Fridge Editor Modal）
+       ========================================================= -->
+  <div id="fridgeModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-walnut/60 backdrop-blur-sm">
+    <div class="w-full max-w-md bg-washi rounded-2xl shadow-2xl border border-brass/40 overflow-hidden">
+      <div id="fridgeModalHeader" class="px-5 py-3.5 bg-celadon text-white flex items-center justify-between">
+        <div>
+          <h3 id="fridgeModalTitle" class="font-serif font-bold text-base">編輯冰箱配置</h3>
+          <p id="fridgeModalSub" class="text-[11px] opacity-85">記錄此台冰箱的標準存放分層與物料</p>
+        </div>
+        <button id="btnCloseFridgeModal" type="button" class="p-1 rounded-lg hover:bg-white/15">✕</button>
+      </div>
+      <div class="p-5 space-y-4">
+        <div>
+          <label for="fridgeNoteInput" class="block text-xs font-bold text-walnut mb-1.5">存放物料與分層說明</label>
+          <textarea id="fridgeNoteInput" rows="4" placeholder="例如：&#10;上層：沙拉醬料、塔塔醬、明太子美乃滋&#10;中層：已分裝生菜盒、小番茄&#10;下層：高湯備用桶" class="w-full rounded-xl bg-white border border-walnut/20 p-3 text-sm text-walnut focus:outline-none focus:ring-2 focus:ring-brass/50"></textarea>
+        </div>
+        <div class="flex justify-end gap-2">
+          <button id="btnCancelFridge" type="button" class="px-4 py-2 rounded-xl bg-washiDark text-walnut text-xs font-medium">取消</button>
+          <button id="btnSaveFridge" type="button" class="px-4 py-2 rounded-xl bg-walnut text-washi text-xs font-medium">儲存冰箱設定</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 輕量提示吐司（Toast） -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div id="toastText" class="px-4 py-2.5 rounded-xl bg-walnut text-washi text-xs font-medium shadow-lg border border-brass/40"></div>
+  </div>
+
+  <!-- =========================================================
+       主邏輯腳本
+       ========================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      // ==========================================
+      // 1. 站區、分類與八台冰箱預設資料
+      // ==========================================
+      const STATIONS = [
+        { id: '甜點區', name: '甜點區', icon: '🍵', desc: '鬆餅、蛋糕捲、布丁、蕨餅、冰淇淋', color: 'bg-matchaLight text-matcha border-matcha/30' },
+        { id: '炸檯麵區', name: '炸檯麵區', icon: '🍜', desc: '烏龍麵、炸物主食、單品炸物、兒童餐', color: 'bg-brassLight text-walnut border-brass/40' },
+        { id: '鐵板火鍋區', name: '鐵板火鍋區', icon: '🍲', desc: '蒸飯類、牛排丼、石鍋飯、紙包魚、鍋物', color: 'bg-terracottaLight text-terracotta border-terracotta/30' },
+        { id: '前台傳菜區', name: '前台傳菜區', icon: '🥗', desc: '沙拉、前菜、冷配料最後擺盤、出餐檢核', color: 'bg-celadonLight text-celadon border-celadon/30' },
+        { id: '洗碗區', name: '洗碗區', icon: '🧼', desc: '餐具分類清洗、高溫消毒、器皿歸位', color: 'bg-washiDark text-walnutLight border-walnut/20' },
+      ];
+
+      const CATEGORIES = [
+        { id: 'ALL', label: '全部餐點' },
+        { id: '甜點與鬆餅', label: '甜點與鬆餅' },
+        { id: '主食、烏龍麵與蒸飯', label: '主食、烏龍麵與蒸飯' },
+        { id: '單品小食與沙拉', label: '單品小食與沙拉' },
+        { id: '鍋物與兒童餐', label: '鍋物與兒童餐' },
+      ];
+
+      let fridges = [
+        { id: 'L1', side: 'left', label: '左 1（冷藏）', note: '點擊填寫存放物料（例如：生菜、沙拉醬料）' },
+        { id: 'L2', side: 'left', label: '左 2（冷藏）', note: '點擊填寫存放物料（例如：漬物、溫泉蛋）' },
+        { id: 'L3', side: 'left', label: '左 3（冷藏）', note: '點擊填寫存放物料（例如：肉品、海鮮備料）' },
+        { id: 'L4', side: 'left', label: '左 4（冷藏）', note: '點擊填寫存放物料（例如：高湯、甜點鮮奶油）' },
+        { id: 'R1', side: 'right', label: '右 1（冷凍）', note: '點擊填寫存放物料（例如：炸物半成品、薯條）' },
+        { id: 'R2', side: 'right', label: '右 2（冷凍）', note: '點擊填寫存放物料（例如：冷凍烏龍麵、年糕）' },
+        { id: 'R3', side: 'right', label: '右 3（冷凍）', note: '點擊填寫存放物料（例如：肉片、海鮮食材）' },
+        { id: 'R4', side: 'right', label: '右 4（冷凍）', note: '點擊填寫存放物料（例如：冰淇淋、冷凍甜點）' },
+      ];
+
+      // ==========================================
+      // 2. 封存.zip + 蒸飯補圖 檔名精準對照表（全 41 道截圖一對一對位）
+      // ==========================================
+      const ZIP_FILENAME_TO_ID = {
+        '洋芋片': 'd01',
+        '黑糖蕨餅': 'd02',
+        '紅豆葛切': 'd03',
+        '抹茶蛋糕卷': 'd04',
+        '抹茶蛋糕捲': 'd04',
+        '焙茶蛋糕卷': 'd05',
+        '焙茶蛋糕捲': 'd05',
+        '焙茶巴斯克': 'd06',
+        '黑糖抹茶布丁': 'd07',
+        '招牌鬆餅': 'd08',
+        '紅豆鬆餅': 'd09',
+        '香蕉巧克力鬆餅': 'd10',
+        '壽喜燒牛肉鍋燒面': 'm01',
+        '壽喜燒牛肉鍋燒麵': 'm01',
+        '鍋燒面': 'm02',
+        '鍋燒麵': 'm02',
+        '豆乳麵': 'm03',
+        '鮭魚蒸飯': 'm04',
+        '雞五目飯': 'm05',
+        '雞五目蒸飯': 'm05',
+        '時蔬和風蒸飯': 'm06',
+        '素蒸飯': 'm06',
+        '牛小排蒸飯': 'm07',
+        '壽喜燒牛肉蒸飯': 'm07',
+        '南蠻雞': 'm08',
+        '香草豬排': 'm09',
+        '照燒雞肉丼': 'm10',
+        '牛小排丼': 'm11',
+        '天婦羅十鍋飯': 'm12',
+        '天婦羅石鍋飯': 'm12',
+        '豬排咖哩': 'm13',
+        '紙包鮭魚': 'm14',
+        '炸雞餐': 'm15',
+        '章魚燒': 's01',
+        '單點炸雞': 's02',
+        '明太子薯條': 's03',
+        '黑芝麻豆腐': 's04',
+        '鬼頭刀': 's05',
+        '三種小菜拼盤': 's06',
+        '烤雞沙拉': 's07',
+        '溫泉蛋沙拉': 's08',
+        '胡椒雪見鍋': 'h01',
+        '海鮮雞肉鍋': 'h02',
+        '豚骨鍋': 'h03',
+        '雞肉鍋': 'h04',
+        '牛肉鍋': 'h05',
+        '天婦羅兒童餐': 'h06',
+        '可樂餅兒童餐': 'h07',
+        '漢堡排兒童餐': 'h08',
+      };
+
+      // ==========================================
+      // 3. 全數 41 道餐點資料庫（含三款獨立兒童套餐）
+      // ==========================================
+      const MENU_ITEMS = [
+        // --- 一、甜點與鬆餅類 (10) ---
+        {
+          id: 'd01', name: '鹽味焦糖洋芋片', category: '甜點與鬆餅', station: '甜點區', vessel: 'bowl', palette: ['#D9A05B', '#8C5230'],
+          ingredients: ['炸洋芋片', '地瓜條', '肉桂粉', '香草冰 2 球', '焦糖醬'],
+          alerts: [], refill: '', layers: [], tags: []
+        },
+        {
+          id: 'd02', name: '黃豆粉黑糖水果蕨餅', category: '甜點與鬆餅', station: '甜點區', vessel: 'cloud', palette: ['#7FA8B8', '#5E402E'],
+          ingredients: ['黑糖蕨餅 7 塊', '季節水果', '堅果碎', '香草冰', '黑糖糖漿'],
+          alerts: ['含堅果碎，過敏客人須特別留意。'], refill: '', layers: [], tags: []
+        },
+        {
+          id: 'd03', name: '葛切紅豆水果', category: '甜點與鬆餅', station: '甜點區', vessel: 'parfait', palette: ['#9B5B5B', '#4A6B53'],
+          ingredients: ['葛切 + 紅茶糖漿', '葡萄柚', '香蕉', '奇異果', '藍莓', '草莓', '紅豆', '鮮奶油', '香草冰淇淋 + 薄荷葉'],
+          alerts: [], refill: '', layers: [], tags: []
+        },
+        {
+          id: 'd04', name: '京都抹茶蛋糕捲', category: '甜點與鬆餅', station: '甜點區', vessel: 'plate', palette: ['#4A6B53', '#8AA678'],
+          ingredients: ['抹茶蛋糕捲', '紅豆泥', '抹茶粉', '抹茶冰淇淋'],
+          alerts: ['冰淇淋不能換口味。'], refill: '', layers: [], tags: ['noCustom']
+        },
+        {
+          id: 'd05', name: '焙茶蛋糕捲', category: '甜點與鬆餅', station: '甜點區', vessel: 'plate', palette: ['#8C6D4F', '#C7A987'],
+          ingredients: ['焙茶蛋糕捲（上撒糖粉）', '焙茶鮮奶油', '栗子', '香草冰淇淋（上撒焙茶粉）'],
+          alerts: ['冰淇淋不能換口味。'], refill: '', layers: [], tags: ['noCustom']
+        },
+        {
+          id: 'd06', name: '焙茶巴斯克', category: '甜點與鬆餅', station: '甜點區', vessel: 'plate', palette: ['#7A5A3A', '#D6B994'],
+          ingredients: ['焙茶巴斯克（上撒糖粉）', '焙茶鮮奶油', '栗子', '香草冰淇淋（上撒焙茶粉）'],
+          alerts: ['冰淇淋不能換口味。'], refill: '', layers: [], tags: ['noCustom']
+        },
+        {
+          id: 'd07', name: '黑糖抹茶布丁', category: '甜點與鬆餅', station: '甜點區', vessel: 'cloud', palette: ['#4A6B53', '#6E94A3'],
+          ingredients: ['抹茶布丁', '鮮奶油（可不要，不可另放）', '黑糖蜜（可不要，不可另放）', '薄荷葉', '草莓', '紅豆', '香蕉'],
+          alerts: ['鮮奶油與黑糖蜜皆「可不要，不可另放」。'], refill: '', layers: [], tags: ['noCustom']
+        },
+        {
+          id: 'd08', name: '招牌茶屋鬆餅', category: '甜點與鬆餅', station: '甜點區', vessel: 'waffle', palette: ['#B58E58', '#4A6B53'],
+          ingredients: ['鬆餅（上面會撒糖粉）', '季節水果', '抹茶冰（可換香草冰 or 水果）', '黑糖糖漿'],
+          alerts: ['抹茶冰可換香草冰或水果。'], refill: '黑糖糖漿：可免費續一次，第 2 次 20 元。', layers: [], tags: ['refill']
+        },
+        {
+          id: 'd09', name: '紅豆奶油鬆餅', category: '甜點與鬆餅', station: '甜點區', vessel: 'waffle', palette: ['#8C4A3E', '#C9A26D'],
+          ingredients: ['鬆餅', '紅豆（不可客製）', '奶油塊（不可客製）', '白玉（不可客製）', '鹽之花（不可客製）', '堅果', '糖粉 + 黃豆粉', '香草冰 + 薄荷葉', '焦糖醬'],
+          alerts: ['紅豆、奶油塊、白玉、鹽之花區塊「不可客製」。'], refill: '焦糖醬：可續。', layers: [], tags: ['noCustom', 'refill']
+        },
+        {
+          id: 'd10', name: '香蕉巧克力鬆餅', category: '甜點與鬆餅', station: '甜點區', vessel: 'waffle', palette: ['#5C3D2E', '#D9B44A'],
+          ingredients: ['鬆餅（上面會撒糖粉）', '香蕉', '鮮奶油', '巧克力米', '巧克力醬'],
+          alerts: [], refill: '鮮奶油：可免費續；巧克力醬：可免費續一次，第 2 次 20 元。', layers: [], tags: ['refill']
+        },
+
+        // --- 二、主食、烏龍麵與蒸飯類 (15) ---
+        {
+          id: 'm01', name: '壽喜燒風牛肉烏龍麵', category: '主食、烏龍麵與蒸飯', station: '炸檯麵區', vessel: 'noodle', palette: ['#5A3828', '#B84A39'],
+          ingredients: ['壽喜燒牛肉（有洋蔥，不可去掉）', '年糕', '生豆皮', '溫泉蛋', '小松菜', '香菇', '小番茄', '蔥'],
+          alerts: ['壽喜燒牛肉內含洋蔥，不可去掉。'], refill: '', layers: [], tags: ['noCustom']
+        },
+        {
+          id: 'm02', name: '茶屋鍋燒烏龍麵', category: '主食、烏龍麵與蒸飯', station: '炸檯麵區', vessel: 'noodle', palette: ['#B58E58', '#4E7D87'],
+          ingredients: ['豬梅花（西班牙產）', '炸蝦', '花蛤', '蔥', '溫泉蛋', '小番茄', '小松菜', '香菇', '檸檬角'],
+          alerts: [], refill: '', layers: [], tags: []
+        },
+        {
+          id: 'm03', name: '豆乳白味噌烏龍麵（蔬食）', category: '主食、烏龍麵與蒸飯', station: '炸檯麵區', vessel: 'noodle', palette: ['#D6C7AE', '#4A6B53'],
+          ingredients: ['南瓜片（炸）', '玉米筍（炸）', '茄子（炸）', '杏鮑菇（炸）', '紅甜椒（炸）', '菠菜', '柚子胡椒 + 辣油（另附）'],
+          alerts: ['蔬菜有炸過，油炸鍋為葷素共用，因此「不是全素」。'], refill: '', layers: [], tags: ['veg']
+        },
+        {
+          id: 'm04', name: '鮭魚蒸飯', category: '主食、烏龍麵與蒸飯', station: '鐵板火鍋區', vessel: 'steamer', palette: ['#D97A54', '#4A6B53'],
+          ingredients: ['白飯', '鹽昆布', '蛋絲', '蓮藕片 3~4 片', '鮭魚 5 片（可能有小刺）', '鮭魚卵（10 克）', '甜豆莢（冷，前台擺放可去）', '芝麻（前台擺放可去）'],
+          alerts: ['鮭魚 5 片可能有小刺，出餐或外場須留意提醒。', '甜豆莢（冷）與芝麻為「前台製作擺放」，客人可要求去掉。'],
+          refill: '鮭魚卵可加購：10 克 80 元。',
+          layers: ['白飯', '鹽昆布', '蛋絲', '蓮藕片 3~4 片', '鮭魚 5 片', '鮭魚卵（10 克）', '【前台最後擺放】甜豆莢（冷）、芝麻'],
+          tags: ['refill', 'layered']
+        },
+        {
+          id: 'm05', name: '雞五目飯', category: '主食、烏龍麵與蒸飯', station: '鐵板火鍋區', vessel: 'steamer', palette: ['#8C5E3C', '#4A6B53'],
+          ingredients: ['白飯', '鹽昆布', '蛋絲', '蓮藕片 3~4 片', '菠菜', '鴻禧菇', '雞五目（含雞腿肉、紅蘿蔔、牛蒡、竹筍、松露醬）'],
+          alerts: ['蒸飯類由鐵板火鍋區負責製作。'],
+          refill: '',
+          layers: ['白飯', '鹽昆布', '蛋絲', '蓮藕片 3~4 片', '菠菜', '鴻禧菇', '雞五目（雞腿肉、紅蘿蔔、牛蒡、竹筍、松露醬）'],
+          tags: ['layered']
+        },
+        {
+          id: 'm06', name: '時蔬和風蒸飯（蔬食）', category: '主食、烏龍麵與蒸飯', station: '鐵板火鍋區', vessel: 'steamer', palette: ['#587A56', '#C9A25B'],
+          ingredients: ['白飯', '鹽昆布', '蓮藕片', '素肉（豆腐、筍丁等炒在一起）', '木耳絲', '甜漬黑豆', '甜豆莢', '栗子地瓜', '綠花椰菜', '南瓜', '豆皮', '玉米筍'],
+          alerts: [
+            '事先擺盤好 → 蒸 → 出餐，故「所有食材皆不可去」。',
+            '附的湯非全素！如遇全素客人，附的湯可換成冰或熱紅茶（冰紅茶不可續，熱紅茶可回沖）。'
+          ],
+          refill: '', layers: [], tags: ['noCustom', 'veg']
+        },
+        {
+          id: 'm07', name: '壽喜燒牛肉蒸飯', category: '主食、烏龍麵與蒸飯', station: '鐵板火鍋區', vessel: 'steamer', palette: ['#6E3F2B', '#B58E58'],
+          ingredients: ['白飯', '鹽昆布', '蛋絲', '蓮藕片 3~4 片', '板豆腐', '香菇', '壽喜燒牛肉（含洋蔥，不可去）', '菠菜', '白芝麻'],
+          alerts: ['壽喜燒牛肉含洋蔥，不可去掉。'],
+          refill: '',
+          layers: ['白飯', '鹽昆布', '蛋絲', '蓮藕片 3~4 片', '板豆腐', '香菇', '壽喜燒牛肉（含洋蔥）', '菠菜', '白芝麻'],
+          tags: ['noCustom', 'layered']
+        },
+        {
+          id: 'm08', name: '塔塔醬脆脆南蠻雞', category: '主食、烏龍麵與蒸飯', station: '炸檯麵區', vessel: 'plate', palette: ['#C27D38', '#6B8E5E'],
+          ingredients: ['雞腿肉', '酪梨', '高麗菜絲', '小番茄', '紫蘇', '檸檬角', '塔塔醬'],
+          alerts: [], refill: '塔塔醬：可另放、可醬多（免費）。', layers: [], tags: ['refill']
+        },
+        {
+          id: 'm09', name: '鹽麴香料豬排', category: '主食、烏龍麵與蒸飯', station: '鐵板火鍋區', vessel: 'plate', palette: ['#8A4F34', '#C49A6C'],
+          ingredients: ['醃鹽麴香料豬排', '蓮藕片', '青花菜', '香菇', '玉米筍', '紅/黃甜椒', '義大利醋醬油 + 蘿蔔泥'],
+          alerts: [], refill: '義大利醋醬油 + 蘿蔔泥：可續。', layers: [], tags: ['refill']
+        },
+        {
+          id: 'm10', name: '鮮酪梨照燒雞肉丼', category: '主食、烏龍麵與蒸飯', station: '鐵板火鍋區', vessel: 'bowl', palette: ['#4A6B53', '#8C4E32'],
+          ingredients: ['雞腿排 + 黑糖漿（可醬多/醬少）', '溫泉蛋', '香鬆', '高麗菜絲', '芝麻葉', '小番茄', '酪梨', '柚子胡椒美乃滋（可不要）', '白芝麻', '檸檬角'],
+          alerts: ['雞腿排黑糖漿可醬多/醬少；柚子胡椒美乃滋可不要。'], refill: '', layers: [], tags: []
+        },
+        {
+          id: 'm11', name: '味噌漬牛排丼', category: '主食、烏龍麵與蒸飯', station: '鐵板火鍋區', vessel: 'bowl', palette: ['#7A332A', '#B58E58'],
+          ingredients: ['味噌漬牛小排（固定 7 分熟，不可調整）', '菠菜', '小番茄', '鴻禧菇', '香菇', '蓮藕', '玉米筍', '紅/黃甜椒', '海苔絲', '海苔鬆', '蒜片', '番茄高湯（番茄底 + 雪見鍋湯底，泡飯吃）'],
+          alerts: [
+            '牛小排是醃漬過再烤，固定 7 分熟，無法烤全熟（會讓外面整個焦掉），客人介意的話要請其換其他餐點。',
+            '番茄高湯（泡飯吃）不可續。'
+          ],
+          refill: '番茄高湯：不可續。', layers: [], tags: ['noCustom', 'refill']
+        },
+        {
+          id: 'm12', name: '海鮮天婦羅石鍋飯', category: '主食、烏龍麵與蒸飯', station: '鐵板火鍋區', vessel: 'stone', palette: ['#4A403A', '#D18B47'],
+          ingredients: ['溫泉蛋（不能做全熟，可不要蛋/可另放）', '蝦仁', '山芹 + 水菜', '炸中卷', '鹽昆布', '高湯（同鍋燒麵，不可續）', '沾醬1：鹽之花 + 檸檬角', '沾醬2：照燒醬', '沾醬3：芥末漬物 + 芝麻 + 海苔絲（搭高湯）'],
+          alerts: [
+            '上餐時務必說明吃法，提醒客人石鍋很燙！',
+            '溫泉蛋不能做全熟，若客人介意可請客人在鍋中悶久一點（也可不要蛋或另放）。'
+          ],
+          refill: '三種醬（鹽之花檸檬角、照燒醬、芥末漬物芝麻海苔絲）皆免費可續；高湯不可續。', layers: [], tags: ['noCustom', 'refill']
+        },
+        {
+          id: 'm13', name: '和風高湯豬排咖哩飯', category: '主食、烏龍麵與蒸飯', station: '炸檯麵區', vessel: 'plate', palette: ['#7C4B27', '#C98A3D'],
+          ingredients: ['炸豬排', '海軍咖哩醬（微微辣；含牛奶、海鮮調味、豬肉羊肉末）', '柴魚片（細）', '芝麻葉', '柚子蘿蔔'],
+          alerts: ['海軍咖哩醬微辣，且含牛奶、海鮮調味與豬肉、羊肉末，不吃牛羊或過敏者須留意。'],
+          refill: '海軍咖哩醬：續醬 60 元。', layers: [], tags: ['refill']
+        },
+        {
+          id: 'm14', name: '柚香紙包鮭魚', category: '主食、烏龍麵與蒸飯', station: '鐵板火鍋區', vessel: 'plate', palette: ['#D47A52', '#E3C58E'],
+          ingredients: ['鮭魚一夜干（醃過）', '鴻禧菇', '香菇', '金針菇', '菠菜', '小番茄', '柚香醬汁（水 + 鹽 + 柚子皮 + 昆布粉 + 酒）', '檸檬角'],
+          alerts: ['皆為事先一份一份包好的，完全無法客製化（不能挑菜不要）。'], refill: '', layers: [], tags: ['noCustom']
+        },
+        {
+          id: 'm15', name: '鹽麴炸雞（新）', category: '主食、烏龍麵與蒸飯', station: '炸檯麵區', vessel: 'plate', palette: ['#C4823E', '#D98E73'],
+          ingredients: ['雞腿肉 5 塊', '高麗菜絲', '紫蘇葉', '檸檬角', '明太子美乃滋', '蜂蜜檸檬蘿蔔泥'],
+          alerts: [], refill: '明太子美乃滋：續醬 60 元；蜂蜜檸檬蘿蔔泥：可續。', layers: [], tags: ['refill']
+        },
+
+        // --- 三、單品小食與沙拉類 (8) ---
+        {
+          id: 's01', name: '明太子章魚燒', category: '單品小食與沙拉', station: '炸檯麵區', vessel: 'plate', palette: ['#B86B43', '#D98E73'],
+          ingredients: ['章魚燒', '高麗菜絲', '巴西里', '紫蘇', '小番茄', '明太子美乃滋'],
+          alerts: [], refill: '明太子美乃滋：續醬 60 元。', layers: [], tags: ['refill']
+        },
+        {
+          id: 's02', name: '唐揚日式炸雞', category: '單品小食與沙拉', station: '炸檯麵區', vessel: 'plate', palette: ['#C47F35', '#D98E73'],
+          ingredients: ['雞腿肉', '高麗菜絲', '檸檬角', '明太子美乃滋', '蜂蜜檸檬蘿蔔泥（蜂蜜 + 檸檬汁 + 蘿蔔泥 + 薑蒜泥）'],
+          alerts: [], refill: '明太子美乃滋：續醬 60 元；蜂蜜檸檬蘿蔔泥：可免費續。', layers: [], tags: ['refill']
+        },
+        {
+          id: 's03', name: '明太子炸薯條', category: '單品小食與沙拉', station: '炸檯麵區', vessel: 'plate', palette: ['#D4A64A', '#D98E73'],
+          ingredients: ['薯條', '海苔絲', '明太子美乃滋'],
+          alerts: [], refill: '明太子美乃滋：續醬 60 元。', layers: [], tags: ['refill']
+        },
+        {
+          id: 's04', name: '黑芝麻日式涼拌豆腐', category: '單品小食與沙拉', station: '前台傳菜區', vessel: 'plate', palette: ['#4A4A48', '#6B8E5E'],
+          ingredients: ['豆腐', '山芹菜', '酪梨', '小番茄', '柴魚片（可以不加，就會是素的）', '鹽昆布', '檸檬角', '黑芝麻醬 + 蘋果醋'],
+          alerts: [
+            '柴魚片可不加，不加即為素食。',
+            '醬汁含蘋果醋，吃起來酸酸的是正常的。'
+          ],
+          refill: '', layers: [], tags: ['veg']
+        },
+        {
+          id: 's05', name: '酥炸鬼刀魚洋芋', category: '單品小食與沙拉', station: '炸檯麵區', vessel: 'plate', palette: ['#B58E58', '#4A6B53'],
+          ingredients: ['鬼頭刀', '馬鈴薯', '青海苔粉', '檸檬角', '野菜塔塔醬'],
+          alerts: [], refill: '野菜塔塔醬：可多可續（免費）。', layers: [], tags: ['refill']
+        },
+        {
+          id: 's06', name: '綜合前菜三品', category: '單品小食與沙拉', station: '前台傳菜區', vessel: 'trio', palette: ['#5C7358', '#C99B4B'],
+          ingredients: [
+            '【柚子胡椒野菇（會辣）】杏鮑菇 + 鴻禧菇 + 香菇 + 奶油 + 柚子胡椒醬油 + 鹽 + 蔥花 + 七味粉',
+            '【雞絲拌鹽昆布】雞胸肉 + 青椒 + 鰹魚露 + 香油 + 鹽昆布 + 白芝麻',
+            '【南瓜芝麻】南瓜 + 白芝麻 + 美乃滋 + 糖 + 鰹魚露 + 芝麻醬'
+          ],
+          alerts: ['柚子胡椒野菇會辣。'], refill: '', layers: [], tags: []
+        },
+        {
+          id: 's07', name: '鹽麴烤雞堅果酪梨沙拉', category: '單品小食與沙拉', station: '前台傳菜區', vessel: 'bowl', palette: ['#4A6B53', '#C98B4B'],
+          ingredients: ['照燒雞', '酪梨', '無子葡萄', '柳丁', '薏仁', '藜麥', '芝麻', '甜菜根', '鳳梨乾', '薄荷', '堅果碎', '柚子胡椒美乃滋（可不要）', '鹽麴優格醬（另放在奶盅裡）'],
+          alerts: ['含堅果碎；柚子胡椒美乃滋可不要；鹽麴優格醬另放奶盅。'], refill: '', layers: [], tags: []
+        },
+        {
+          id: 's08', name: '厚切培根溫泉蛋沙拉', category: '單品小食與沙拉', station: '前台傳菜區', vessel: 'bowl', palette: ['#A65249', '#5A7A58'],
+          ingredients: ['綜合生菜', '芝麻葉', '小番茄', '綠節瓜', '蓮藕片', '南瓜片', '培根（可不要）', '溫泉蛋（可另放可不要，不可熟）', '義大利醋醬油（義大利葡萄醋 + 醬油 + 昆布 + 蒜泥 + 橄欖油）'],
+          alerts: ['溫泉蛋可另放或不要，但「不可做全熟」。'], refill: '義大利醋醬油：可續。', layers: [], tags: ['noCustom', 'refill']
+        },
+
+        // --- 四、鍋物與兒童餐類 (8：5 鍋物 + 3 兒童餐) ---
+        {
+          id: 'h01', name: '柚香胡椒雪見鍋', category: '鍋物與兒童餐', station: '鐵板火鍋區', vessel: 'hotpot', palette: ['#7D8C78', '#B85D4B'],
+          ingredients: ['【湯底】鰹魚露、水、白蘿蔔泥、柚子胡椒', '豬梅花（西班牙產）', '山芹菜', '蔥絲', '【火鍋沾醬】鰹魚醬油（加水調和）+ 柚子胡椒'],
+          alerts: ['火鍋加湯一律加高湯（含鰹魚露）。'], refill: '單點肉盤可選：雞肉（純雞肉無雞肉丸/蔥段）、豬肉。', layers: [], tags: []
+        },
+        {
+          id: 'h02', name: '海鮮雞肉青海菜鍋', category: '鍋物與兒童餐', station: '鐵板火鍋區', vessel: 'hotpot', palette: ['#3C6E71', '#4A6B53'],
+          ingredients: ['【湯底】青海菜湯底（蛤蜊汁 + 鰹魚露 + 香菇粉）+ 貽貝 + 海瓜子', '鬼頭刀', '中卷', '雞肉', '海菜', '【火鍋沾醬】柑橘醋醬'],
+          alerts: ['火鍋加湯一律加高湯（含鰹魚露）。'], refill: '單點肉盤可選：雞肉（純雞肉無雞肉丸/蔥段）、豬肉。', layers: [], tags: []
+        },
+        {
+          id: 'h03', name: '博多豚骨胡麻鍋', category: '鍋物與兒童餐', station: '鐵板火鍋區', vessel: 'hotpot', palette: ['#C2B29F', '#B84A39'],
+          ingredients: ['【湯底】濃縮豚骨湯 + 蒜末 + 白芝麻醬', '豬梅花（西班牙產）', '【火鍋沾醬】胡麻醬（白胡麻醬 + 鰹魚露 + 橙醋醬油 + 糖 + 辣油）'],
+          alerts: ['胡麻沾醬含辣油，不吃辣客人須留意。', '火鍋加湯一律加高湯（含鰹魚露）。'], refill: '', layers: [], tags: []
+        },
+        {
+          id: 'h04', name: '雞肉鹽麴野菜鍋', category: '鍋物與兒童餐', station: '鐵板火鍋區', vessel: 'hotpot', palette: ['#A69B8D', '#587A56'],
+          ingredients: ['【湯底】鰹魚露、水、雞白湯、鹽麴', '雞腿肉', '雞肉丸', '蔥段', '【火鍋沾醬】柑橘醋醬'],
+          alerts: ['單點雞肉盤只有純雞肉，無雞肉丸與蔥段。', '火鍋加湯一律加高湯（含鰹魚露）。'], refill: '', layers: [], tags: []
+        },
+        {
+          id: 'h05', name: '牛肉野菇味噌壽喜燒鍋', category: '鍋物與兒童餐', station: '鐵板火鍋區', vessel: 'hotpot', palette: ['#6E3B2B', '#B84A39'],
+          ingredients: ['【湯底】鰹魚露 + 香菇粉 + 味噌', '牛肉片（牛小排）', '香菇', '秀珍菇', '舞菇', '【火鍋沾醬】柑橘醋醬', '【另附】辣油 + 七味醬'],
+          alerts: ['另附辣油 + 七味醬。', '火鍋加湯一律加高湯（含鰹魚露）。'], refill: '', layers: [], tags: []
+        },
+        {
+          id: 'h06', name: '天婦羅烏龍麵兒童套餐（280 元）', category: '鍋物與兒童餐', station: '炸檯麵區', vessel: 'kids', palette: ['#D49B4B', '#5A8CA8'],
+          ingredients: ['天婦羅烏龍麵', '固定搭配：柳橙汁', '附餐：水果優格、布丁'],
+          alerts: [
+            '限 12 歲以下才能點購。',
+            '水果的優格可以不要（因只有一小點，優格無法另放）。',
+            '固定搭配柳橙汁；布丁與飲料無法後上。'
+          ],
+          refill: '', layers: [], tags: ['noCustom']
+        },
+        {
+          id: 'h07', name: '炸蝦可樂餅兒童套餐（280 元）', category: '鍋物與兒童餐', station: '炸檯麵區', vessel: 'kids', palette: ['#C9863C', '#5A8CA8'],
+          ingredients: ['炸蝦', '可樂餅', '白飯', '固定搭配：柳橙汁', '附餐：水果優格、布丁'],
+          alerts: [
+            '限 12 歲以下才能點購。',
+            '水果的優格可以不要（因只有一小點，優格無法另放）。',
+            '固定搭配柳橙汁；布丁與飲料無法後上。'
+          ],
+          refill: '', layers: [], tags: ['noCustom']
+        },
+        {
+          id: 'h08', name: '漢堡排兒童套餐（280 元）', category: '鍋物與兒童餐', station: '炸檯麵區', vessel: 'kids', palette: ['#8A4B38', '#5A8CA8'],
+          ingredients: ['漢堡排（醬可不要、可另放，無法醬多）', '白飯', '固定搭配：柳橙汁', '附餐：水果優格、布丁'],
+          alerts: [
+            '限 12 歲以下才能點購。',
+            '漢堡排的醬可以不要、可以另放，無法醬多。',
+            '水果的優格可以不要（因只有一小點，優格無法另放）。',
+            '固定搭配柳橙汁；布丁與飲料無法後上。'
+          ],
+          refill: '', layers: [], tags: ['noCustom']
+        },
+      ];
+
+      // 記憶體狀態
+      const STORAGE_KEY = 'wired_chaya_manual_v2';
+      let sopNotes = {};
+      let customImages = {};
+      let currentCategory = 'ALL';
+      let currentStation = 'ALL';
+      let activeQuickChip = null;
+      let currentFilteredIds = [];
+      let currentModalDishId = null;
+      let currentEditingFridgeId = null;
+
+      function updateZipBannerVisibility() {
+        const banner = document.getElementById('zipBanner');
+        if (!banner) return;
+        const count = Object.keys(customImages).length;
+        if (count >= 41) {
+          banner.classList.add('hidden');
+        } else {
+          banner.classList.remove('hidden');
+        }
+      }
+
+      function loadLocalState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('wired_chaya_manual_v1');
+          if (!raw) return;
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed.fridges)) fridges = parsed.fridges;
+          if (parsed.sopNotes && typeof parsed.sopNotes === 'object') sopNotes = parsed.sopNotes;
+          if (parsed.customImages && typeof parsed.customImages === 'object') customImages = parsed.customImages;
+        } catch (err) {
+          // 忽略讀取錯誤
+        }
+      }
+
+      function saveLocalState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({ fridges, sopNotes, customImages }));
+          updateZipBannerVisibility();
+        } catch (err) {
+          showToast('本機空間接近上限，建議點擊右上角「匯出備份」保存資料');
+        }
+      }
+
+      // 將任意圖片轉為最佳化 JPEG，確保全部 41 張高畫質截圖都能穩定存入本機
+      function optimizeImageDataUrl(dataUrl, maxW = 440) {
+        return new Promise((resolve) => {
+          const img = new Image();
+          img.onload = () => {
+            const canvas = document.createElement('canvas');
+            const scale = img.width > maxW ? maxW / img.width : 1;
+            canvas.width = Math.max(1, Math.round(img.width * scale));
+            canvas.height = Math.max(1, Math.round(img.height * scale));
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+            resolve(canvas.toDataURL('image/jpeg', 0.8));
+          };
+          img.onerror = () => resolve(null);
+          img.src = dataUrl;
+        });
+      }
+
+      function matchDishIdByFilename(filename) {
+        // 取得純檔名（去除路徑與副檔名，並做 Unicode 正規化以相容 macOS NFD 中文檔名）
+        const base = filename.split('/').pop().replace(/\.[^.]+$/, '').normalize('NFC').trim();
+        if (ZIP_FILENAME_TO_ID[base]) return ZIP_FILENAME_TO_ID[base];
+        for (const [key, dishId] of Object.entries(ZIP_FILENAME_TO_ID)) {
+          if (base.includes(key)) return dishId;
+        }
+        return null;
+      }
+
+      async function handleZipOrImageFiles(fileList) {
+        if (!fileList || fileList.length === 0) return;
+        let matchedCount = 0;
+
+        showToast('正在解析檔案並自動配對餐點圖片...');
+
+        for (const file of Array.from(fileList)) {
+          const lower = file.name.toLowerCase();
+          if (lower.endsWith('.zip') || file.type === 'application/zip' || file.type === 'application/x-zip-compressed') {
+            if (typeof JSZip === 'undefined') {
+              showToast('ZIP 解析元件載入中，請稍候 2 秒再試一次');
+              return;
+            }
+            try {
+              const zip = await JSZip.loadAsync(file);
+              const entries = Object.values(zip.files);
+              for (const entry of entries) {
+                if (entry.dir) continue;
+                // 略過 macOS 隱藏系統檔 (__MACOSX 或 ._ 開頭)
+                if (entry.name.includes('__MACOSX') || entry.name.split('/').pop().startsWith('._')) continue;
+                if (!/\.(png|jpe?g|webp)$/i.test(entry.name)) continue;
+
+                const dishId = matchDishIdByFilename(entry.name);
+                if (!dishId) continue;
+                const base64 = await entry.async('base64');
+                const ext = entry.name.toLowerCase().endsWith('.png') ? 'image/png' : 'image/jpeg';
+                const optimized = await optimizeImageDataUrl(`data:${ext};base64,${base64}`, 440);
+                if (optimized) {
+                  customImages[dishId] = optimized;
+                  matchedCount++;
+                }
+              }
+            } catch (err) {
+              showToast('讀取 ZIP 檔時發生錯誤，請確認檔案是否完整');
+            }
+          } else if (file.type.startsWith('image/') || /\.(png|jpe?g|webp)$/i.test(lower)) {
+            if (file.name.startsWith('._')) continue;
+            const dishId = matchDishIdByFilename(file.name);
+            if (!dishId) continue;
+            const rawUrl = await new Promise((res) => {
+              const reader = new FileReader();
+              reader.onload = (e) => res(e.target.result);
+              reader.readAsDataURL(file);
+            });
+            const optimized = await optimizeImageDataUrl(rawUrl, 440);
+            if (optimized) {
+              customImages[dishId] = optimized;
+              matchedCount++;
+            }
+          }
+        }
+
+        if (matchedCount > 0) {
+          saveLocalState();
+          renderMenuGrid();
+          if (currentModalDishId) openDishModal(currentModalDishId);
+          showToast(`成功自動配對並貼上 ${matchedCount} 張餐點實拍圖！（目前共 ${Object.keys(customImages).length} / 41 張）`);
+        } else {
+          showToast('未偵測到對應餐點名稱的圖片，請確認檔名是否為餐點名稱');
+        }
+      }
+
+      // ==========================================
+      // 4. 和風器皿幾何 SVG 視覺生成器（預設佔位插圖）
+      // ==========================================
+      function generateDishArtSVG(item) {
+        const [c1, c2] = item.palette || ['#4A6B53', '#B58E58'];
+        const vessel = item.vessel || 'plate';
+        let shape = '';
+
+        if (vessel === 'steamer') {
+          shape = `
+            <circle cx="160" cy="115" r="66" fill="#E3D2B7" stroke="#8C6D4F" stroke-width="4"/>
+            <circle cx="160" cy="115" r="56" fill="${c1}" fill-opacity="0.22" stroke="#8C6D4F" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <circle cx="145" cy="105" r="18" fill="${c1}" fill-opacity="0.85"/>
+            <circle cx="176" cy="122" r="15" fill="${c2}" fill-opacity="0.85"/>
+            <circle cx="155" cy="134" r="10" fill="#F8F6F0" stroke="${c1}" stroke-width="2"/>
+          `;
+        } else if (vessel === 'hotpot' || vessel === 'noodle' || vessel === 'stone') {
+          shape = `
+            <rect x="82" y="108" width="156" height="14" rx="7" fill="#3E2F26"/>
+            <circle cx="160" cy="115" r="62" fill="#2E2622" stroke="#5C4E45" stroke-width="4"/>
+            <circle cx="160" cy="115" r="50" fill="${c1}" fill-opacity="0.35"/>
+            <path d="M126 115 Q160 88 194 115 Q160 142 126 115Z" fill="${c2}" fill-opacity="0.75"/>
+            <circle cx="148" cy="108" r="9" fill="#F8F6F0" fill-opacity="0.9"/>
+            <circle cx="176" cy="122" r="7" fill="${c1}"/>
+          `;
+        } else if (vessel === 'waffle') {
+          shape = `
+            <circle cx="160" cy="115" r="65" fill="#F4EFE6" stroke="#D5C8B4" stroke-width="2"/>
+            <rect x="118" y="75" width="84" height="80" rx="14" fill="${c1}" fill-opacity="0.88" stroke="#6B4423" stroke-width="2"/>
+            <path d="M138 75V155M160 75V155M182 75V155M118 95H202M118 115H202M118 135H202" stroke="#6B4423" stroke-opacity="0.45" stroke-width="2"/>
+            <circle cx="182" cy="95" r="14" fill="${c2}" stroke="#F8F6F0" stroke-width="2"/>
+          `;
+        } else if (vessel === 'cloud') {
+          shape = `
+            <path d="M105 142 C82 142 75 112 98 103 C102 80 132 72 150 86 C168 70 202 78 206 102 C228 108 225 142 198 142 Z" fill="${c1}" fill-opacity="0.32" stroke="${c1}" stroke-width="2.5"/>
+            <circle cx="138" cy="115" r="15" fill="${c2}" fill-opacity="0.85"/>
+            <circle cx="175" cy="114" r="17" fill="#F8F6F0" stroke="${c2}" stroke-width="2"/>
+            <circle cx="175" cy="114" r="8" fill="${c1}"/>
+          `;
+        } else if (vessel === 'parfait') {
+          shape = `
+            <path d="M126 70 H194 L178 136 H142 Z" fill="#FFFFFF" fill-opacity="0.7" stroke="#8D7B6C" stroke-width="2"/>
+            <path d="M148 136 H172 L180 162 H140 Z" fill="#D5C8B4"/>
+            <circle cx="160" cy="84" r="16" fill="${c1}" fill-opacity="0.85"/>
+            <circle cx="148" cy="100" r="11" fill="${c2}" fill-opacity="0.85"/>
+            <circle cx="172" cy="100" r="10" fill="#F4EDE1"/>
+          `;
+        } else if (vessel === 'kids') {
+          shape = `
+            <rect x="86" y="74" width="148" height="84" rx="14" fill="#EFE7D8" stroke="#C4B094" stroke-width="2.5"/>
+            <rect x="98" y="86" width="68" height="60" rx="10" fill="${c1}" fill-opacity="0.28" stroke="${c1}" stroke-width="1.5"/>
+            <circle cx="196" cy="104" r="16" fill="${c2}" fill-opacity="0.7"/>
+            <circle cx="196" cy="136" r="11" fill="#E6A13C"/>
+          `;
+        } else {
+          shape = `
+            <circle cx="160" cy="115" r="66" fill="#F4EFE6" stroke="#CFC2AE" stroke-width="2.5"/>
+            <circle cx="160" cy="115" r="52" fill="${c1}" fill-opacity="0.16"/>
+            <ellipse cx="152" cy="114" rx="32" ry="22" fill="${c1}" fill-opacity="0.82"/>
+            <circle cx="182" cy="104" r="13" fill="${c2}" fill-opacity="0.85"/>
+            <circle cx="176" cy="130" r="8" fill="#F8F6F0" stroke="${c2}" stroke-width="1.5"/>
+          `;
+        }
+
+        return `
+          <svg viewBox="0 0 320 220" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bg-${item.id}" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#F6F2E9"/>
+                <stop offset="100%" stop-color="#EAE3D5"/>
+              </linearGradient>
+            </defs>
+            <rect width="320" height="220" fill="url(#bg-${item.id})"/>
+            <circle cx="275" cy="38" r="46" fill="${c1}" fill-opacity="0.07"/>
+            <circle cx="38" cy="185" r="54" fill="${c2}" fill-opacity="0.07"/>
+            ${shape}
+            <text x="160" y="200" text-anchor="middle" fill="#6B5648" font-size="11" font-family="Noto Serif TC, serif" letter-spacing="1.5" opacity="0.85">WIRED CHAYA・待補實拍圖</text>
+          </svg>
+        `;
+      }
+
+      // ==========================================
+      // 5. 吐司提示工具
+      // ==========================================
+      let toastTimer = null;
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        const text = document.getElementById('toastText');
+        if (!toast || !text) return;
+        text.textContent = msg;
+        toast.classList.remove('opacity-0', 'translate-y-3');
+        toast.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.add('opacity-0', 'translate-y-3');
+          toast.classList.remove('opacity-100', 'translate-y-0');
+        }, 3000);
+      }
+
+      // ==========================================
+      // 6. 渲染五大站區與八台冰箱
+      // ==========================================
+      function renderStations() {
+        const container = document.getElementById('stationCardsGrid');
+        if (!container) return;
+        container.innerHTML = STATIONS.map((st) => {
+          const count = MENU_ITEMS.filter((i) => i.station === st.id).length;
+          const isActive = currentStation === st.id;
+          return `
+            <button type="button" data-station="${st.id}" class="station-card text-left p-3 rounded-xl border transition ${st.color} ${isActive ? 'ring-2 ring-walnut shadow-md scale-[1.01]' : 'hover:shadow-sm opacity-90 hover:opacity-100'}">
+              <div class="flex items-center justify-between gap-1">
+                <span class="font-serif font-bold text-sm">${st.icon} ${st.name}</span>
+                <span class="text-[11px] px-1.5 py-0.5 rounded-md bg-white/70 font-medium">${count} 道</span>
+              </div>
+              <p class="text-[11px] opacity-80 mt-1 line-clamp-2 leading-snug">${st.desc}</p>
+            </button>
+          `;
+        }).join('');
+
+        container.querySelectorAll('.station-card').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const stId = btn.dataset.station;
+            currentStation = (currentStation === stId) ? 'ALL' : stId;
+            const select = document.getElementById('stationSelect');
+            if (select) select.value = currentStation;
+            renderStations();
+            renderMenuGrid();
+          });
+        });
+      }
+
+      function renderFridges() {
+        const leftGrid = document.getElementById('fridgeLeftGrid');
+        const rightGrid = document.getElementById('fridgeRightGrid');
+        if (!leftGrid || !rightGrid) return;
+
+        const buildCard = (f) => {
+          const isLeft = f.side === 'left';
+          const badgeClass = isLeft ? 'bg-celadon text-white' : 'bg-indigoFrost text-white';
+          const borderClass = isLeft ? 'border-celadon/25 hover:border-celadon' : 'border-indigoFrost/25 hover:border-indigoFrost';
+          return `
+            <button type="button" data-fridge="${f.id}" class="fridge-btn text-left bg-white/90 rounded-lg p-2.5 border ${borderClass} transition hover:shadow-sm flex flex-col justify-between min-h-[78px]">
+              <div class="flex items-center justify-between gap-1 mb-1">
+                <span class="text-[11px] font-bold px-1.5 py-0.5 rounded ${badgeClass}">${f.label}</span>
+                <span class="text-[10px] text-walnutLight">編輯</span>
+              </div>
+              <p class="text-[11px] text-walnutLight leading-snug line-clamp-2">${escapeHtml(f.note)}</p>
+            </button>
+          `;
+        };
+
+        leftGrid.innerHTML = fridges.filter((f) => f.side === 'left').map(buildCard).join('');
+        rightGrid.innerHTML = fridges.filter((f) => f.side === 'right').map(buildCard).join('');
+
+        document.querySelectorAll('.fridge-btn').forEach((btn) => {
+          btn.addEventListener('click', () => openFridgeModal(btn.dataset.fridge));
+        });
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      // ==========================================
+      // 7. 渲染分類書籤與餐點卡片網格
+      // ==========================================
+      function renderCategoryTabs() {
+        const container = document.getElementById('categoryTabs');
+        if (!container) return;
+        container.innerHTML = CATEGORIES.map((cat) => {
+          const count = cat.id === 'ALL'
+            ? MENU_ITEMS.length
+            : MENU_ITEMS.filter((i) => i.category === cat.id).length;
+          const active = currentCategory === cat.id;
+          return `
+            <button type="button" data-cat="${cat.id}" class="cat-tab shrink-0 px-3.5 py-2 rounded-xl text-xs font-medium transition border ${
+              active
+                ? 'bg-walnut text-washi border-walnut shadow-sm'
+                : 'bg-washi text-walnutLight border-walnut/15 hover:bg-brassLight hover:text-walnut'
+            }">
+              ${cat.label} <span class="ml-1 opacity-75">(${count})</span>
+            </button>
+          `;
+        }).join('');
+
+        container.querySelectorAll('.cat-tab').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            currentCategory = btn.dataset.cat;
+            renderCategoryTabs();
+            renderMenuGrid();
+          });
+        });
+      }
+
+      function renderMenuGrid() {
+        const grid = document.getElementById('menuGrid');
+        const emptyState = document.getElementById('emptyState');
+        const resultCount = document.getElementById('resultCount');
+        const keyword = (document.getElementById('searchInput')?.value || '').trim().toLowerCase();
+
+        const filtered = MENU_ITEMS.filter((item) => {
+          if (currentCategory !== 'ALL' && item.category !== currentCategory) return false;
+          if (currentStation !== 'ALL' && item.station !== currentStation) return false;
+          if (activeQuickChip && !item.tags.includes(activeQuickChip)) return false;
+          if (keyword) {
+            const haystack = [
+              item.name,
+              item.category,
+              item.station,
+              ...item.ingredients,
+              ...item.alerts,
+              item.refill,
+              sopNotes[item.id] || '',
+            ].join(' ').toLowerCase();
+            if (!haystack.includes(keyword)) return false;
+          }
+          return true;
+        });
+
+        currentFilteredIds = filtered.map((i) => i.id);
+        if (resultCount) {
+          resultCount.textContent = `顯示 ${filtered.length} / ${MENU_ITEMS.length} 道餐點`;
+        }
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '';
+          emptyState.classList.remove('hidden');
+          return;
+        }
+        emptyState.classList.add('hidden');
+
+        grid.innerHTML = filtered.map((item) => {
+          const hasPhoto = Boolean(customImages[item.id]);
+          const hasSop = Boolean(sopNotes[item.id] && sopNotes[item.id].trim());
+          const hasAlert = item.alerts.length > 0;
+          const previewIngredients = item.ingredients.slice(0, 4).join('、') + (item.ingredients.length > 4 ? '…' : '');
+
+          return `
+            <article data-id="${item.id}" class="book-card dish-card cursor-pointer bg-white rounded-2xl border border-walnut/12 overflow-hidden flex flex-col shadow-sm">
+              <!-- 視覺封面 -->
+              <div class="relative aspect-[16/10] w-full bg-washiDark overflow-hidden">
+                ${
+                  hasPhoto
+                    ? `<img src="${customImages[item.id]}" alt="${escapeHtml(item.name)}" class="w-full h-full object-cover" />`
+                    : generateDishArtSVG(item)
+                }
+                <span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-md text-[11px] font-medium bg-walnut/80 text-washi backdrop-blur-sm">
+                  ${item.station}
+                </span>
+                ${hasSop ? `<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-md text-[11px] font-medium bg-matcha text-washi shadow-sm">已補 SOP</span>` : ''}
+              </div>
+
+              <!-- 卡片內容 -->
+              <div class="p-4 flex-1 flex flex-col justify-between gap-2.5">
+                <div>
+                  <div class="text-[11px] text-brass font-medium mb-0.5">${item.category}</div>
+                  <h3 class="font-serif text-base font-bold text-walnut leading-snug">${escapeHtml(item.name)}</h3>
+                  <p class="text-xs text-walnutLight mt-1.5 line-clamp-2 leading-relaxed">${escapeHtml(previewIngredients)}</p>
+                </div>
+
+                <!-- 標籤列 -->
+                <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-walnut/10">
+                  ${hasAlert ? `<span class="text-[10px] font-medium px-2 py-0.5 rounded-full bg-terracottaLight text-terracotta border border-terracotta/25">⚠️ 紅線注意</span>` : ''}
+                  ${item.refill ? `<span class="text-[10px] font-medium px-2 py-0.5 rounded-full bg-brassLight text-walnut border border-brass/30">🥣 續醬/加購</span>` : ''}
+                  ${item.layers.length > 0 ? `<span class="text-[10px] font-medium px-2 py-0.5 rounded-full bg-celadonLight text-celadon border border-celadon/25">🍱 依序組裝</span>` : ''}
+                  <span class="ml-auto text-[11px] text-matcha font-medium">查看作法 →</span>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        grid.querySelectorAll('.dish-card').forEach((card) => {
+          card.addEventListener('click', () => openDishModal(card.dataset.id));
+        });
+      }
+
+      // ==========================================
+      // 8. 書籍跨頁式餐點詳情彈窗邏輯
+      // ==========================================
+      function openDishModal(dishId) {
+        const item = MENU_ITEMS.find((i) => i.id === dishId);
+        if (!item) return;
+        currentModalDishId = dishId;
+
+        document.getElementById('modalCategoryBadge').textContent = item.category;
+        document.getElementById('modalTitle').textContent = item.name;
+        document.getElementById('modalStationTag').textContent = `負責站區：${item.station}`;
+
+        // 圖片或插圖
+        const imgEl = document.getElementById('modalCustomImg');
+        const artEl = document.getElementById('modalArtContainer');
+        const removeBtn = document.getElementById('btnRemovePhoto');
+        if (customImages[dishId]) {
+          imgEl.src = customImages[dishId];
+          imgEl.classList.remove('hidden');
+          artEl.classList.add('hidden');
+          removeBtn.classList.remove('hidden');
+        } else {
+          imgEl.src = '';
+          imgEl.classList.add('hidden');
+          artEl.innerHTML = generateDishArtSVG(item);
+          artEl.classList.remove('hidden');
+          removeBtn.classList.add('hidden');
+        }
+
+        // 紅線警語
+        const alertsBox = document.getElementById('modalAlertsBox');
+        const alertsList = document.getElementById('modalAlertsList');
+        if (item.alerts.length > 0) {
+          alertsList.innerHTML = item.alerts.map((a) => `<li>${escapeHtml(a)}</li>`).join('');
+          alertsBox.classList.remove('hidden');
+        } else {
+          alertsBox.classList.add('hidden');
+        }
+
+        // 續醬規則
+        const refillBox = document.getElementById('modalRefillBox');
+        if (item.refill) {
+          document.getElementById('modalRefillText').textContent = item.refill;
+          refillBox.classList.remove('hidden');
+        } else {
+          refillBox.classList.add('hidden');
+        }
+
+        // 由底至頂組裝
+        const layersBox = document.getElementById('modalLayersBox');
+        const layersList = document.getElementById('modalLayersList');
+        if (item.layers.length > 0) {
+          layersList.innerHTML = item.layers.map((l) => `<li>${escapeHtml(l)}</li>`).join('');
+          layersBox.classList.remove('hidden');
+        } else {
+          layersBox.classList.add('hidden');
+        }
+
+        // 原材料列表
+        const ingList = document.getElementById('modalIngredientsList');
+        ingList.innerHTML = item.ingredients.map((ing) => `
+          <li class="flex items-start gap-1.5 bg-white/80 rounded-lg px-2.5 py-1.5 border border-walnut/10">
+            <span class="text-matcha mt-0.5">•</span>
+            <span class="leading-snug">${escapeHtml(ing)}</span>
+          </li>
+        `).join('');
+
+        // SOP 筆記
+        document.getElementById('modalSopInput').value = sopNotes[dishId] || '';
+
+        const modal = document.getElementById('dishModal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeDishModal() {
+        const modal = document.getElementById('dishModal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+        currentModalDishId = null;
+      }
+
+      function navigateModalDish(step) {
+        if (!currentModalDishId || currentFilteredIds.length === 0) return;
+        const idx = currentFilteredIds.indexOf(currentModalDishId);
+        if (idx === -1) return;
+        const nextIdx = (idx + step + currentFilteredIds.length) % currentFilteredIds.length;
+        openDishModal(currentFilteredIds[nextIdx]);
+      }
+
+      // ==========================================
+      // 9. 冰箱編輯彈窗邏輯
+      // ==========================================
+      function openFridgeModal(fridgeId) {
+        const f = fridges.find((item) => item.id === fridgeId);
+        if (!f) return;
+        currentEditingFridgeId = fridgeId;
+
+        const header = document.getElementById('fridgeModalHeader');
+        header.className = `px-5 py-3.5 text-white flex items-center justify-between ${f.side === 'left' ? 'bg-celadon' : 'bg-indigoFrost'}`;
+        document.getElementById('fridgeModalTitle').textContent = `編輯 ${f.label}`;
+        document.getElementById('fridgeModalSub').textContent = f.side === 'left'
+          ? '左側冷藏區（0°C ~ 4°C）— 填寫此台冰箱存放的食材與醬料'
+          : '右側冷凍區（-18°C 以下）— 填寫此台冰箱存放的冷凍半成品與肉類';
+        document.getElementById('fridgeNoteInput').value = f.note;
+
+        const modal = document.getElementById('fridgeModal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeFridgeModal() {
+        const modal = document.getElementById('fridgeModal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        currentEditingFridgeId = null;
+      }
+
+      // ==========================================
+      // 10. 重設篩選與 JSON 備份匯出/匯入
+      // ==========================================
+      function resetAllFilters() {
+        currentCategory = 'ALL';
+        currentStation = 'ALL';
+        activeQuickChip = null;
+
+        document.querySelectorAll('.quick-chip').forEach((btn) => {
+          btn.classList.remove('ring-2', 'ring-walnut', 'bg-walnut', 'text-washi');
+          btn.classList.add('bg-white');
+        });
+
+        const stationSelect = document.getElementById('stationSelect');
+        if (stationSelect) stationSelect.value = 'ALL';
+        const searchInput = document.getElementById('searchInput');
+        if (searchInput) searchInput.value = '';
+
+        renderStations();
+        renderCategoryTabs();
+        renderMenuGrid();
+      }
+
+      function exportBackupJson() {
+        try {
+          const payload = {
+            version: '2.0',
+            exportedAt: new Date().toISOString(),
+            fridges,
+            sopNotes,
+            customImages,
+          };
+          const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `chaya_manual_backup_${new Date().toISOString().slice(0, 10)}.json`;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          showToast('已匯出 SOP、冰箱配置與餐點圖片備份檔');
+        } catch (err) {
+          showToast('匯出失敗，請稍後再試');
+        }
+      }
+
+      // ==========================================
+      // 11. 事件綁定與初始化
+      // ==========================================
+      document.addEventListener('DOMContentLoaded', () => {
+        loadLocalState();
+        updateZipBannerVisibility();
+        renderStations();
+        renderFridges();
+        renderCategoryTabs();
+        renderMenuGrid();
+
+        // 匯入 封存.zip 或多張截圖自動對位
+        document.getElementById('inputZipOrImages').addEventListener('change', (e) => {
+          handleZipOrImageFiles(e.target.files);
+          e.target.value = '';
+        });
+        document.getElementById('inputZipBanner').addEventListener('change', (e) => {
+          handleZipOrImageFiles(e.target.files);
+          e.target.value = '';
+        });
+
+        // 空間與冰箱面板收合切換
+        const spacePanel = document.getElementById('kitchenSpacePanel');
+        const toggleSpace = () => {
+          spacePanel.classList.toggle('hidden');
+        };
+        document.getElementById('btnToggleSpace').addEventListener('click', toggleSpace);
+        document.getElementById('btnCollapseSpace').addEventListener('click', toggleSpace);
+
+        // 搜尋與站區篩選
+        document.getElementById('searchInput').addEventListener('input', renderMenuGrid);
+        document.getElementById('stationSelect').addEventListener('change', (e) => {
+          currentStation = e.target.value;
+          renderStations();
+          renderMenuGrid();
+        });
+
+        // 紅線快篩按鈕
+        document.querySelectorAll('.quick-chip').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const chip = btn.dataset.chip;
+            activeQuickChip = (activeQuickChip === chip) ? null : chip;
+            document.querySelectorAll('.quick-chip').forEach((b) => {
+              if (b.dataset.chip === activeQuickChip) {
+                b.classList.add('ring-2', 'ring-walnut', 'bg-walnut', 'text-washi');
+                b.classList.remove('bg-white');
+              } else {
+                b.classList.remove('ring-2', 'ring-walnut', 'bg-walnut', 'text-washi');
+                b.classList.add('bg-white');
+              }
+            });
+            renderMenuGrid();
+          });
+        });
+
+        // 重設篩選
+        document.getElementById('btnResetFilters').addEventListener('click', resetAllFilters);
+        document.getElementById('btnEmptyReset').addEventListener('click', resetAllFilters);
+
+        // 餐點彈窗事件
+        document.getElementById('btnCloseModal').addEventListener('click', closeDishModal);
+        document.getElementById('btnPrevDish').addEventListener('click', () => navigateModalDish(-1));
+        document.getElementById('btnNextDish').addEventListener('click', () => navigateModalDish(1));
+        document.getElementById('dishModal').addEventListener('click', (e) => {
+          if (e.target.id === 'dishModal') closeDishModal();
+        });
+
+        // 儲存 SOP 筆記
+        document.getElementById('btnSaveSop').addEventListener('click', () => {
+          if (!currentModalDishId) return;
+          sopNotes[currentModalDishId] = document.getElementById('modalSopInput').value.trim();
+          saveLocalState();
+          renderMenuGrid();
+          showToast('已儲存此餐點的製作方法 SOP');
+        });
+
+        // 單張更換餐點實拍照片
+        document.getElementById('inputDishPhoto').addEventListener('change', async (e) => {
+          const file = e.target.files?.[0];
+          if (!file || !currentModalDishId) return;
+          const rawUrl = await new Promise((res) => {
+            const reader = new FileReader();
+            reader.onload = (ev) => res(ev.target.result);
+            reader.readAsDataURL(file);
+          });
+          const optimized = await optimizeImageDataUrl(rawUrl, 480);
+          if (optimized) {
+            customImages[currentModalDishId] = optimized;
+            saveLocalState();
+            openDishModal(currentModalDishId);
+            renderMenuGrid();
+            showToast('已更新此餐點實拍圖');
+          }
+          e.target.value = '';
+        });
+
+        // 恢復插圖
+        document.getElementById('btnRemovePhoto').addEventListener('click', () => {
+          if (!currentModalDishId) return;
+          delete customImages[currentModalDishId];
+          saveLocalState();
+          openDishModal(currentModalDishId);
+          renderMenuGrid();
+          showToast('已恢復為預設和風插圖');
+        });
+
+        // 冰箱彈窗事件
+        document.getElementById('btnCloseFridgeModal').addEventListener('click', closeFridgeModal);
+        document.getElementById('btnCancelFridge').addEventListener('click', closeFridgeModal);
+        document.getElementById('fridgeModal').addEventListener('click', (e) => {
+          if (e.target.id === 'fridgeModal') closeFridgeModal();
+        });
+        document.getElementById('btnSaveFridge').addEventListener('click', () => {
+          const f = fridges.find((item) => item.id === currentEditingFridgeId);
+          if (f) {
+            f.note = document.getElementById('fridgeNoteInput').value.trim() || '（尚未填寫存放內容）';
+            saveLocalState();
+            renderFridges();
+            showToast(`已更新 ${f.label} 的存放配置`);
+          }
+          closeFridgeModal();
+        });
+
+        // 匯出 / 匯入 JSON
+        document.getElementById('btnExportJson').addEventListener('click', exportBackupJson);
+        document.getElementById('inputImportJson').addEventListener('change', (e) => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = (ev) => {
+            try {
+              const data = JSON.parse(ev.target.result);
+              if (Array.isArray(data.fridges)) fridges = data.fridges;
+              if (data.sopNotes && typeof data.sopNotes === 'object') sopNotes = data.sopNotes;
+              if (data.customImages && typeof data.customImages === 'object') customImages = data.customImages;
+              saveLocalState();
+              renderFridges();
+              renderMenuGrid();
+              showToast('已成功還原 SOP、冰箱配置與圖片備份');
+            } catch (err) {
+              showToast('備份檔格式錯誤，無法匯入');
+            }
+          };
+          reader.readAsText(file);
+          e.target.value = '';
+        });
+
+        // 鍵盤快速鍵（ESC 關閉彈窗、左右鍵切換餐點）
+        document.addEventListener('keydown', (e) => {
+          if (currentModalDishId) {
+            if (e.key === 'Escape') closeDishModal();
+            else if (e.key === 'ArrowLeft' && document.activeElement.tagName !== 'TEXTAREA') navigateModalDish(-1);
+            else if (e.key === 'ArrowRight' && document.activeElement.tagName !== 'TEXTAREA') navigateModalDish(1);
+          } else if (currentEditingFridgeId && e.key === 'Escape') {
+            closeFridgeModal();
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
